@@ -1,0 +1,2290 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Mosiur Rahman — Graphic Designer & Brand Identity Specialist</title>
+  <meta name="description" content="Luxury graphic design and brand identity studio of Md. Mosiur Rahman based in Dhaka, Bangladesh. Specializing in custom logos, restaurant menus, printables, stationery, and vector art." />
+
+  <!-- Google Fonts: Syne (Editorial Display), Plus Jakarta Sans (Clean UI), JetBrains Mono (Technical Print Specs) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Syne', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            obsidian: {
+              950: '#060910',
+              900: '#090D16',
+              800: '#111827',
+              700: '#1E293B',
+            },
+            accent: {
+              teal: '#2DD4BF',
+              cyan: '#0EA5E9',
+            },
+          },
+          boxShadow: {
+            'glow-teal': '0 0 40px -10px rgba(45, 212, 191, 0.35)',
+            'glow-cyan': '0 0 40px -10px rgba(14, 165, 233, 0.35)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Architectural Grid, Glassmorphism, & Micro-Interaction Styles -->
+  <style>
+    :root {
+      --grid-color: rgba(15, 23, 42, 0.06);
+    }
+    html.dark {
+      --grid-color: rgba(148, 163, 184, 0.07);
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Subtle architectural studio grid background */
+    .bg-studio-grid {
+      background-size: 48px 48px;
+      background-image:
+        linear-gradient(to right, var(--grid-color) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-color) 1px, transparent 1px);
+    }
+
+    /* Smooth scroll reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Subtle floating motion for hero artboard */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-float-slow {
+      animation: floatSlow 6s ease-in-out infinite;
+    }
+
+    /* Animated gradient sheen for accent borders */
+    .studio-card {
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.3s ease,
+                  box-shadow 0.3s ease;
+    }
+    .studio-card:hover {
+      transform: translateY(-4px);
+    }
+
+    /* Custom subtle scrollbars */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(100, 116, 139, 0.35);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(45, 212, 191, 0.6);
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-900 dark:bg-obsidian-900 dark:text-slate-100 antialiased selection:bg-teal-400/30 selection:text-teal-200 transition-colors duration-300">
+
+  <!-- Ambient Studio Background Layers -->
+  <div class="fixed inset-0 -z-10 pointer-events-none overflow-hidden">
+    <div class="absolute inset-0 bg-studio-grid"></div>
+    <div class="absolute -top-40 -left-32 w-[540px] h-[540px] rounded-full bg-teal-500/10 dark:bg-teal-400/10 blur-[120px]"></div>
+    <div class="absolute top-1/3 -right-40 w-[560px] h-[560px] rounded-full bg-sky-500/10 dark:bg-sky-500/10 blur-[130px]"></div>
+    <div class="absolute bottom-0 left-1/3 w-[480px] h-[480px] rounded-full bg-cyan-400/5 dark:bg-teal-500/5 blur-[120px]"></div>
+  </div>
+
+  <!-- =========================================================
+       1. STICKY GLASSMORPHIC HEADER
+  ========================================================== -->
+  <header class="sticky top-0 z-40 backdrop-blur-xl bg-white/80 dark:bg-obsidian-900/75 border-b border-slate-200/80 dark:border-slate-800/80 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Custom Geometric Monogram Logo -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <div class="relative w-11 h-11 rounded-xl bg-slate-900 dark:bg-obsidian-800 border border-slate-700/80 dark:border-teal-400/30 flex items-center justify-center shadow-sm group-hover:border-teal-400 transition-colors">
+            <svg viewBox="0 0 40 40" class="w-7 h-7" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M7 30V10L15 20L23 10V30" stroke="#2DD4BF" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
+              <path d="M23 10H30C32.7614 10 35 12.2386 35 15C35 17.7614 32.7614 20 30 20H23M29 20L35 30" stroke="#F8FAFC" stroke-width="2.4" stroke-linecap="square"/>
+              <circle cx="34.5" cy="30.5" r="2" fill="#0EA5E9"/>
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block font-display font-extrabold text-base sm:text-lg tracking-wider text-slate-900 dark:text-white">
+              MOSIUR RAHMAN<span class="text-teal-500 dark:text-teal-400">.</span>
+            </span>
+            <span class="block font-mono text-[10px] uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400">
+              Brand Identity Studio
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-600 dark:text-slate-300" aria-label="Main navigation">
+          <a href="#services" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Services</a>
+          <a href="#work" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Work</a>
+          <a href="#experience" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Experience</a>
+          <a href="#estimator" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors inline-flex items-center gap-1.5">
+            Estimator
+            <span id="nav-scope-badge" class="hidden px-1.5 py-0.5 text-[10px] font-mono font-semibold rounded-full bg-teal-500/20 text-teal-700 dark:text-teal-300 border border-teal-500/30">0</span>
+          </a>
+          <a href="#contact" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right Controls: Theme Toggle + CTA + Mobile Menu Trigger -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <!-- Theme Toggle Button -->
+          <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle Light and Dark Theme"
+            class="p-2.5 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-white/80 dark:bg-obsidian-800/80 text-slate-700 dark:text-slate-200 hover:border-teal-500/60 hover:text-teal-500 transition-all"
+          >
+            <!-- Sun Icon (shown in dark mode) -->
+            <svg id="icon-sun" class="w-5 h-5 hidden dark:block" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1.5M12 19.5V21M4.219 4.219l1.061 1.061M18.72 18.72l1.06 1.06M3 12h1.5M19.5 12H21M4.219 19.781l1.061-1.061M18.72 5.28l1.06-1.06M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+            </svg>
+            <!-- Moon Icon (shown in light mode) -->
+            <svg id="icon-moon" class="w-5 h-5 block dark:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" />
+            </svg>
+          </button>
+
+          <!-- Primary CTA -->
+          <a
+            href="#estimator"
+            class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-sm bg-slate-900 text-white dark:bg-gradient-to-r dark:from-teal-400 dark:to-sky-400 dark:text-obsidian-950 hover:opacity-95 shadow-sm dark:shadow-glow-teal transition-all"
+          >
+            <span>Start a Project</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+
+          <!-- Mobile Hamburger -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            aria-label="Open Navigation Menu"
+            aria-expanded="false"
+            class="lg:hidden p-2.5 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-white/80 dark:bg-obsidian-800/80 text-slate-700 dark:text-slate-200"
+          >
+            <svg id="hamburger-open" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="hamburger-close" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-obsidian-900/95 backdrop-blur-xl">
+      <div class="px-4 py-5 space-y-2">
+        <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-obsidian-800">Curated Services</a>
+        <a href="#work" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-obsidian-800">Portfolio Showcase</a>
+        <a href="#experience" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-obsidian-800">Experience & Toolkit</a>
+        <a href="#estimator" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-obsidian-800">
+          <span>Project Scope Builder</span>
+          <span id="mobile-scope-badge" class="hidden px-2 py-0.5 text-xs font-mono rounded-full bg-teal-500/20 text-teal-600 dark:text-teal-300">0</span>
+        </a>
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-obsidian-800">Contact & Commissions</a>
+        <div class="pt-2">
+          <a href="#estimator" class="mobile-nav-link flex items-center justify-center gap-2 w-full py-3.5 rounded-xl font-semibold text-sm bg-slate-900 text-white dark:bg-gradient-to-r dark:from-teal-400 dark:to-sky-400 dark:text-obsidian-950">
+            Start a Project
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- =========================================================
+         2. EDITORIAL HERO SECTION
+    ========================================================== -->
+    <section class="relative pt-12 pb-16 sm:pt-20 sm:pb-24 lg:pt-24 lg:pb-28">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+          <!-- Left Editorial Copy -->
+          <div class="lg:col-span-7 space-y-7">
+            <!-- Live Availability Pill -->
+            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/90 dark:bg-obsidian-800/90 border border-slate-200 dark:border-teal-400/25 shadow-sm">
+              <span class="relative flex h-2.5 w-2.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-teal-500 dark:bg-teal-400"></span>
+              </span>
+              <span class="font-mono text-xs tracking-wide text-slate-700 dark:text-teal-300 font-medium">
+                Available for Commissions &bull; Dhaka, Bangladesh
+              </span>
+            </div>
+
+            <!-- Display Headline -->
+            <div class="space-y-3">
+              <p class="font-mono text-xs sm:text-sm uppercase tracking-[0.26em] text-teal-600 dark:text-teal-400 font-semibold">
+                MD. MOSIUR RAHMAN
+              </p>
+              <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.5rem] leading-[1.06] tracking-tight text-slate-950 dark:text-white">
+                Elevating Brands Through
+                <span class="bg-gradient-to-r from-teal-500 via-cyan-500 to-sky-500 dark:from-teal-300 dark:via-cyan-300 dark:to-sky-400 bg-clip-text text-transparent">
+                  Precision Visual Identity.
+                </span>
+              </h1>
+            </div>
+
+            <!-- Subtitle -->
+            <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300/90 max-w-2xl leading-relaxed">
+              Graphic Designer &amp; Brand Identity Specialist crafting bespoke logos, high-converting restaurant menus, press-ready print collateral, and infinitely scalable vector art for ambitious global clients since 2020.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+              <a
+                href="#services"
+                class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl font-semibold text-sm sm:text-base bg-slate-900 text-white dark:bg-gradient-to-r dark:from-teal-400 dark:to-sky-400 dark:text-obsidian-950 shadow-lg dark:shadow-glow-teal hover:scale-[1.01] transition-all"
+              >
+                <span>Explore Curated Services</span>
+                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 13.5L12 21m0 0l-7.5-7.5M12 21V3" />
+                </svg>
+              </a>
+              <a
+                href="#estimator"
+                class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl font-semibold text-sm sm:text-base border border-slate-300 dark:border-slate-700 bg-white/80 dark:bg-obsidian-800/70 text-slate-800 dark:text-slate-100 hover:border-teal-500 dark:hover:border-teal-400/60 transition-all"
+              >
+                <svg class="w-4 h-4 text-teal-600 dark:text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+                <span>Build Project Scope</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Interactive Design Studio Canvas Mockup -->
+          <div class="lg:col-span-5 relative">
+            <div class="animate-float-slow relative rounded-3xl p-4 sm:p-5 bg-white/90 dark:bg-obsidian-800/85 border border-slate-200 dark:border-slate-700/80 shadow-2xl backdrop-blur-xl">
+
+              <!-- Artboard Top Toolbar -->
+              <div class="flex items-center justify-between pb-3.5 mb-4 border-b border-slate-200 dark:border-slate-700/70">
+                <div class="flex items-center gap-2">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-400/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-400/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+                  <span class="ml-2 font-mono text-[11px] text-slate-500 dark:text-slate-400">brand_system_v4.ai</span>
+                </div>
+                <div class="flex items-center gap-1.5">
+                  <button
+                    id="toggle-nodes-btn"
+                    type="button"
+                    class="px-2.5 py-1 rounded-lg font-mono text-[10px] font-medium border border-teal-500/40 bg-teal-500/10 text-teal-700 dark:text-teal-300 hover:bg-teal-500/20 transition-colors"
+                  >
+                    Nodes: ON
+                  </button>
+                  <button
+                    id="toggle-bleed-btn"
+                    type="button"
+                    class="px-2.5 py-1 rounded-lg font-mono text-[10px] font-medium border border-slate-300 dark:border-slate-600 text-slate-600 dark:text-slate-300 hover:border-sky-400 transition-colors"
+                  >
+                    Bleed: ON
+                  </button>
+                </div>
+              </div>
+
+              <!-- Interactive Vector Artboard Viewport -->
+              <div class="relative rounded-2xl overflow-hidden bg-slate-950 border border-slate-800 aspect-[4/3] flex items-center justify-center p-6">
+                <!-- Technical Grid Inside Artboard -->
+                <div class="absolute inset-0 opacity-25" style="background-image: linear-gradient(to right, #334155 1px, transparent 1px), linear-gradient(to bottom, #334155 1px, transparent 1px); background-size: 24px 24px;"></div>
+
+                <!-- CMYK Print Bleed Guides (Toggleable) -->
+                <div id="hero-bleed-guides" class="absolute inset-3 border border-dashed border-cyan-400/60 rounded-lg pointer-events-none transition-opacity duration-300">
+                  <span class="absolute -top-2.5 left-2 px-1.5 bg-slate-950 font-mono text-[9px] text-cyan-300">BLEED 3.0MM</span>
+                  <span class="absolute -bottom-2.5 right-2 px-1.5 bg-slate-950 font-mono text-[9px] text-cyan-300">CMYK &bull; 300 DPI</span>
+                  <!-- Crop Marks -->
+                  <span class="absolute -top-2 -left-2 w-3 h-3 border-t-2 border-l-2 border-teal-400"></span>
+                  <span class="absolute -top-2 -right-2 w-3 h-3 border-t-2 border-r-2 border-teal-400"></span>
+                  <span class="absolute -bottom-2 -left-2 w-3 h-3 border-b-2 border-l-2 border-teal-400"></span>
+                  <span class="absolute -bottom-2 -right-2 w-3 h-3 border-b-2 border-r-2 border-teal-400"></span>
+                </div>
+
+                <!-- Precision Geometric Logo Mark SVG -->
+                <svg id="hero-vector-svg" viewBox="0 0 280 200" class="relative z-10 w-full h-full max-w-[260px]" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <!-- Golden Ratio Construction Circles -->
+                  <g id="hero-vector-nodes" class="transition-opacity duration-300">
+                    <circle cx="140" cy="100" r="64" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="0.9" stroke-dasharray="3 3"/>
+                    <circle cx="140" cy="100" r="40" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="0.9" stroke-dasharray="2 3"/>
+                    <line x1="40" y1="100" x2="240" y2="100" stroke="#475569" stroke-width="0.7" stroke-dasharray="4 4"/>
+                    <line x1="140" y1="22" x2="140" y2="178" stroke="#475569" stroke-width="0.7" stroke-dasharray="4 4"/>
+                    <!-- Bezier Handle Lines -->
+                    <line x1="86" y1="62" x2="140" y2="36" stroke="#2DD4BF" stroke-width="1"/>
+                    <line x1="194" y1="138" x2="140" y2="164" stroke="#2DD4BF" stroke-width="1"/>
+                    <circle cx="86" cy="62" r="3" fill="#090D16" stroke="#2DD4BF" stroke-width="1.5"/>
+                    <circle cx="194" cy="138" r="3" fill="#090D16" stroke="#2DD4BF" stroke-width="1.5"/>
+                  </g>
+
+                  <!-- Core Monogram Emblem (Color Swatch Dynamic) -->
+                  <path id="hero-logo-primary" d="M88 136V64L140 104L192 64V136" stroke="#2DD4BF" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+                  <path id="hero-logo-secondary" d="M114 136L140 116L166 136" stroke="#0EA5E9" stroke-width="5" stroke-linecap="square"/>
+                  <rect id="hero-logo-dot" x="135" y="42" width="10" height="10" transform="rotate(45 140 47)" fill="#F8FAFC"/>
+
+                  <!-- Anchor Point Squares -->
+                  <g id="hero-anchor-points" class="transition-opacity duration-300">
+                    <rect x="84.5" y="60.5" width="7" height="7" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1.5"/>
+                    <rect x="136.5" y="100.5" width="7" height="7" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1.5"/>
+                    <rect x="188.5" y="60.5" width="7" height="7" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1.5"/>
+                    <rect x="84.5" y="132.5" width="7" height="7" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1.5"/>
+                    <rect x="188.5" y="132.5" width="7" height="7" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1.5"/>
+                  </g>
+                </svg>
+
+                <!-- Floating Spec Pill Inside Canvas -->
+                <div class="absolute bottom-3 left-3 z-20 px-2.5 py-1 rounded-md bg-slate-900/90 border border-slate-700/80 font-mono text-[10px] text-slate-300 flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>
+                  <span>VECTOR MASTER &bull; AI / SVG / EPS</span>
+                </div>
+              </div>
+
+              <!-- Interactive Brand Swatch Selector Footer -->
+              <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2">
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400">Palette:</span>
+                  <button type="button" data-swatch="teal" class="swatch-btn w-6 h-6 rounded-full bg-gradient-to-tr from-teal-400 to-sky-400 ring-2 ring-offset-2 ring-teal-400 dark:ring-offset-obsidian-800 transition-transform hover:scale-110" aria-label="Cyan Teal Studio Palette"></button>
+                  <button type="button" data-swatch="gold" class="swatch-btn w-6 h-6 rounded-full bg-gradient-to-tr from-amber-300 to-yellow-500 ring-offset-2 dark:ring-offset-obsidian-800 transition-transform hover:scale-110" aria-label="Luxury Gold Palette"></button>
+                  <button type="button" data-swatch="crimson" class="swatch-btn w-6 h-6 rounded-full bg-gradient-to-tr from-rose-400 to-orange-400 ring-offset-2 dark:ring-offset-obsidian-800 transition-transform hover:scale-110" aria-label="Editorial Coral Palette"></button>
+                </div>
+                <span id="swatch-label" class="font-mono text-[11px] text-slate-600 dark:text-slate-300">#2DD4BF / #0EA5E9</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust Metrics Strip -->
+        <div class="mt-14 sm:mt-20 grid grid-cols-2 lg:grid-cols-4 gap-4 reveal">
+          <div class="rounded-2xl p-5 bg-white/80 dark:bg-obsidian-800/60 border border-slate-200/90 dark:border-slate-800 backdrop-blur-sm">
+            <p class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white">6+ Years</p>
+            <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400">Design Craft (2020–Present)</p>
+          </div>
+          <div class="rounded-2xl p-5 bg-white/80 dark:bg-obsidian-800/60 border border-slate-200/90 dark:border-slate-800 backdrop-blur-sm">
+            <p class="font-display font-extrabold text-2xl sm:text-3xl text-teal-600 dark:text-teal-400">100%</p>
+            <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400">Print &amp; Digital Precision</p>
+          </div>
+          <div class="rounded-2xl p-5 bg-white/80 dark:bg-obsidian-800/60 border border-slate-200/90 dark:border-slate-800 backdrop-blur-sm">
+            <p class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white">Fiverr Pro</p>
+            <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400">Top-Tier Freelance Craft</p>
+          </div>
+          <div class="rounded-2xl p-5 bg-white/80 dark:bg-obsidian-800/60 border border-slate-200/90 dark:border-slate-800 backdrop-blur-sm">
+            <p class="font-display font-extrabold text-2xl sm:text-3xl text-sky-600 dark:text-sky-400">EN / BN</p>
+            <p class="mt-1 text-xs sm:text-sm text-slate-600 dark:text-slate-400">English &amp; Bengali Fluency</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. CURATED "TOP OF THE EDGE" SERVICES (BENTO GRID)
+    ========================================================== -->
+    <section id="services" class="py-20 sm:py-28 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 reveal">
+          <div class="max-w-2xl">
+            <span class="font-mono text-xs uppercase tracking-[0.24em] text-teal-600 dark:text-teal-400 font-semibold">
+              01 // Curated Studio Offerings
+            </span>
+            <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-slate-950 dark:text-white">
+              Top-of-the-Edge Design Services
+            </h2>
+          </div>
+          <p class="text-slate-600 dark:text-slate-400 max-w-md text-sm sm:text-base leading-relaxed">
+            Every engagement is engineered with commercial print specifications, vector scalability, and unmistakable visual authority. Add services directly to your scope below.
+          </p>
+        </div>
+
+        <!-- Bento Grid Container (Populated dynamically for synced state) -->
+        <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-5 reveal">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. INTERACTIVE PORTFOLIO SHOWCASE (FILTERABLE GALLERY)
+    ========================================================== -->
+    <section id="work" class="py-20 sm:py-28 border-t border-slate-200/70 dark:border-slate-800/70 bg-slate-100/60 dark:bg-obsidian-950/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header & Filter Tabs -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 reveal">
+          <div>
+            <span class="font-mono text-xs uppercase tracking-[0.24em] text-teal-600 dark:text-teal-400 font-semibold">
+              02 // Selected Works
+            </span>
+            <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-slate-950 dark:text-white">
+              Curated Portfolio Showcase
+            </h2>
+          </div>
+
+          <!-- Filter Buttons -->
+          <div id="portfolio-filters" class="flex flex-wrap gap-2" role="tablist" aria-label="Filter portfolio works">
+            <button type="button" data-filter="All" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-slate-900 text-white dark:bg-teal-400 dark:text-obsidian-950">All</button>
+            <button type="button" data-filter="Brand Identity" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-obsidian-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-400">Brand Identity</button>
+            <button type="button" data-filter="Restaurant Menus" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-obsidian-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-400">Restaurant Menus</button>
+            <button type="button" data-filter="Printables" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-obsidian-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-400">Printables</button>
+            <button type="button" data-filter="Vector Art" class="filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-obsidian-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-400">Vector Art</button>
+          </div>
+        </div>
+
+        <!-- Portfolio Cards Grid -->
+        <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+          <!-- Rendered via JS with bespoke inline SVG/HTML mockups -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. INTERACTIVE PROJECT SCOPE & QUOTE BUILDER
+    ========================================================== -->
+    <section id="estimator" class="py-20 sm:py-28 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12 reveal">
+          <span class="font-mono text-xs uppercase tracking-[0.24em] text-teal-600 dark:text-teal-400 font-semibold">
+            03 // Interactive Studio Configurator
+          </span>
+          <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-slate-950 dark:text-white">
+            Build Your Project Scope
+          </h2>
+          <p class="mt-4 text-slate-600 dark:text-slate-400 text-sm sm:text-base">
+            Select the curated deliverables you need, pick your preferred pace, and dispatch a structured design brief straight to Md. Mosiur Rahman via Email or WhatsApp.
+          </p>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start reveal">
+          <!-- Left Configurator Controls -->
+          <div class="lg:col-span-7 space-y-8">
+            <!-- Step A: Select Services -->
+            <div class="rounded-3xl p-6 sm:p-8 bg-white/90 dark:bg-obsidian-800/70 border border-slate-200 dark:border-slate-800">
+              <div class="flex items-center justify-between mb-5">
+                <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">
+                  1. Select Curated Services
+                </h3>
+                <button id="clear-scope-btn" type="button" class="font-mono text-xs text-slate-500 hover:text-teal-500 transition-colors">
+                  Reset Selection
+                </button>
+              </div>
+              <div id="scope-services-list" class="grid sm:grid-cols-2 gap-3.5">
+                <!-- Synced checkboxes rendered by JS -->
+              </div>
+            </div>
+
+            <!-- Step B: Timeline & Output Preference -->
+            <div class="rounded-3xl p-6 sm:p-8 bg-white/90 dark:bg-obsidian-800/70 border border-slate-200 dark:border-slate-800 space-y-6">
+              <h3 class="font-display font-bold text-lg sm:text-xl text-slate-900 dark:text-white">
+                2. Turnaround Pace &amp; Project Notes
+              </h3>
+
+              <!-- Timeline Radio Cards -->
+              <div class="grid sm:grid-cols-2 gap-3.5">
+                <label class="cursor-pointer">
+                  <input type="radio" name="timeline" value="Standard Studio (4–7 Business Days)" checked class="peer sr-only" />
+                  <div class="p-4 rounded-2xl border border-slate-200 dark:border-slate-700 peer-checked:border-teal-500 peer-checked:bg-teal-500/10 transition-all">
+                    <div class="flex items-center justify-between">
+                      <span class="font-semibold text-sm text-slate-900 dark:text-white">Standard Studio</span>
+                      <span class="font-mono text-[11px] px-2 py-0.5 rounded-md bg-slate-100 dark:bg-obsidian-900 text-slate-600 dark:text-slate-300">4–7 Days</span>
+                    </div>
+                    <p class="mt-1.5 text-xs text-slate-500 dark:text-slate-400">Balanced concept exploration &amp; thorough revisions.</p>
+                  </div>
+                </label>
+
+                <label class="cursor-pointer">
+                  <input type="radio" name="timeline" value="Priority Express (48–72 Hours)" class="peer sr-only" />
+                  <div class="p-4 rounded-2xl border border-slate-200 dark:border-slate-700 peer-checked:border-sky-400 peer-checked:bg-sky-500/10 transition-all">
+                    <div class="flex items-center justify-between">
+                      <span class="font-semibold text-sm text-slate-900 dark:text-white">Priority Express</span>
+                      <span class="font-mono text-[11px] px-2 py-0.5 rounded-md bg-sky-500/15 text-sky-600 dark:text-sky-300">48–72 Hrs</span>
+                    </div>
+                    <p class="mt-1.5 text-xs text-slate-500 dark:text-slate-400">Fast-tracked studio queue for urgent launches.</p>
+                  </div>
+                </label>
+              </div>
+
+              <!-- Optional Brand Name & Notes -->
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="scope-brand-name" class="block text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
+                    Brand / Business Name
+                  </label>
+                  <input
+                    id="scope-brand-name"
+                    type="text"
+                    placeholder="e.g., Saffron Bistro / Vertex Co."
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-obsidian-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-teal-400 transition-colors"
+                  />
+                </div>
+                <div>
+                  <label for="scope-format-pref" class="block text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
+                    Primary Usage
+                  </label>
+                  <select
+                    id="scope-format-pref"
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-obsidian-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-teal-400 transition-colors"
+                  >
+                    <option value="Print + Digital Full Package (CMYK & RGB)">Print + Digital Full Package</option>
+                    <option value="Commercial Print-Ready (CMYK 300 DPI + Bleed)">Commercial Print-Ready (CMYK)</option>
+                    <option value="Digital & Social Media Optimized (RGB / SVG)">Digital &amp; Social Optimized</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="scope-notes" class="block text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
+                  Brief Notes, Style Direction or Reference Ideas
+                </label>
+                <textarea
+                  id="scope-notes"
+                  rows="3"
+                  placeholder="Share your vision, color mood, dimensions (e.g. A4 tri-fold menu), or deadline..."
+                  class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-obsidian-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:outline-none focus:border-teal-400 transition-colors resize-none"
+                ></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Live Summary & Dispatch Panel -->
+          <div class="lg:col-span-5 lg:sticky lg:top-28">
+            <div class="rounded-3xl p-6 sm:p-8 bg-slate-900 text-white dark:bg-obsidian-800/95 border border-slate-800 dark:border-teal-400/25 shadow-2xl">
+              <div class="flex items-center justify-between pb-4 border-b border-slate-800 dark:border-slate-700">
+                <div>
+                  <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-teal-400">Live Studio Brief</p>
+                  <h3 class="font-display font-bold text-xl mt-1">Deliverables Summary</h3>
+                </div>
+                <span id="summary-count-pill" class="px-3 py-1 rounded-full font-mono text-xs bg-teal-400/15 text-teal-300 border border-teal-400/30">
+                  0 Selected
+                </span>
+              </div>
+
+              <!-- Selected Items List -->
+              <div id="scope-summary-items" class="py-5 space-y-3 min-h-[120px] border-b border-slate-800 dark:border-slate-700">
+                <!-- Populated dynamically -->
+              </div>
+
+              <!-- Spec Meta Details -->
+              <div class="py-4 space-y-2.5 text-xs font-mono border-b border-slate-800 dark:border-slate-700">
+                <div class="flex justify-between gap-2">
+                  <span class="text-slate-400">TURNAROUND:</span>
+                  <span id="summary-timeline" class="text-slate-100 text-right">Standard Studio (4–7 Days)</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-slate-400">OUTPUT SPEC:</span>
+                  <span id="summary-format" class="text-teal-300 text-right">Print + Digital Full Package</span>
+                </div>
+                <div class="flex justify-between gap-2">
+                  <span class="text-slate-400">INCLUDED FILES:</span>
+                  <span id="summary-files" class="text-slate-200 text-right">AI, EPS, PDF, SVG, PNG</span>
+                </div>
+              </div>
+
+              <!-- Dispatch Action Buttons -->
+              <div class="pt-6 space-y-3">
+                <button
+                  id="dispatch-whatsapp-btn"
+                  type="button"
+                  class="w-full py-3.5 px-5 rounded-xl font-semibold text-sm bg-gradient-to-r from-teal-400 to-sky-400 text-obsidian-950 hover:opacity-95 shadow-glow-teal flex items-center justify-center gap-2 transition-all"
+                >
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20.52 3.48A11.86 11.86 0 0012.05 0C5.49 0 .16 5.33.16 11.89c0 2.09.55 4.14 1.59 5.95L0 24l6.33-1.66a11.86 11.86 0 005.72 1.46h.01c6.56 0 11.89-5.33 11.89-11.89 0-3.18-1.24-6.16-3.43-8.43zM12.06 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 01-1.51-5.27c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 012.89 7c0 5.45-4.44 9.9-9.88 9.9zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+                  </svg>
+                  <span>Send Brief via WhatsApp</span>
+                </button>
+
+                <div class="grid grid-cols-2 gap-3">
+                  <button
+                    id="dispatch-email-btn"
+                    type="button"
+                    class="py-3 px-4 rounded-xl font-semibold text-xs sm:text-sm bg-slate-800 dark:bg-obsidian-900 hover:bg-slate-700 border border-slate-700 text-slate-100 flex items-center justify-center gap-2 transition-colors"
+                  >
+                    <svg class="w-4 h-4 text-teal-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                    <span>Send Email</span>
+                  </button>
+                  <button
+                    id="copy-brief-btn"
+                    type="button"
+                    class="py-3 px-4 rounded-xl font-semibold text-xs sm:text-sm bg-slate-800 dark:bg-obsidian-900 hover:bg-slate-700 border border-slate-700 text-slate-100 flex items-center justify-center gap-2 transition-colors"
+                  >
+                    <svg class="w-4 h-4 text-sky-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                    </svg>
+                    <span>Copy Brief</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. EXPERIENCE, CREDENTIALS & TOOLKIT
+    ========================================================== -->
+    <section id="experience" class="py-20 sm:py-28 border-t border-slate-200/70 dark:border-slate-800/70 bg-slate-100/60 dark:bg-obsidian-950/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-14 reveal">
+          <span class="font-mono text-xs uppercase tracking-[0.24em] text-teal-600 dark:text-teal-400 font-semibold">
+            04 // Background &amp; Mastery
+          </span>
+          <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl tracking-tight text-slate-950 dark:text-white">
+            Experience, Credentials &amp; Toolkit
+          </h2>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 reveal">
+          <!-- Left: Experience Timeline -->
+          <div class="lg:col-span-7 space-y-6">
+            <h3 class="font-mono text-xs uppercase tracking-[0.2em] text-slate-500 dark:text-slate-400 font-semibold">
+              Career Timeline
+            </h3>
+
+            <div class="relative pl-6 sm:pl-8 border-l-2 border-slate-200 dark:border-slate-800 space-y-8">
+              <!-- Role 1: Fiverr -->
+              <article class="relative rounded-3xl p-6 sm:p-7 bg-white dark:bg-obsidian-800/75 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-teal-400 ring-4 ring-slate-100 dark:ring-obsidian-900"></span>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <span class="font-mono text-xs px-3 py-1 rounded-full bg-teal-500/15 text-teal-700 dark:text-teal-300 font-semibold">
+                    2022 – Present
+                  </span>
+                  <span class="font-mono text-xs text-slate-500 dark:text-slate-400">Global Clients &bull; Remote</span>
+                </div>
+                <h4 class="font-display font-bold text-xl text-slate-950 dark:text-white">
+                  Freelance Graphic Designer
+                </h4>
+                <p class="text-sm font-medium text-teal-600 dark:text-teal-400 mt-0.5">
+                  Fiverr &bull; fiverr.com/mosiur_graphics
+                </p>
+                <ul class="mt-4 space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+                  <li class="flex items-start gap-2.5">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-400 shrink-0"></span>
+                    <span>Creating custom logos, brand identity, and restaurant menus tailored to clients' specific business goals.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-400 shrink-0"></span>
+                    <span>Preparing press-ready print materials and crisp digital assets engineered to exact commercial specifications.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-teal-400 shrink-0"></span>
+                    <span>Maintaining high-quality communication, responsive milestones, and compelling visual storytelling.</span>
+                  </li>
+                </ul>
+              </article>
+
+              <!-- Role 2: Creative Studio -->
+              <article class="relative rounded-3xl p-6 sm:p-7 bg-white dark:bg-obsidian-800/75 border border-slate-200 dark:border-slate-800 shadow-sm">
+                <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-sky-400 ring-4 ring-slate-100 dark:ring-obsidian-900"></span>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <span class="font-mono text-xs px-3 py-1 rounded-full bg-sky-500/15 text-sky-700 dark:text-sky-300 font-semibold">
+                    2020 – 2022
+                  </span>
+                  <span class="font-mono text-xs text-slate-500 dark:text-slate-400">Dhaka, Bangladesh</span>
+                </div>
+                <h4 class="font-display font-bold text-xl text-slate-950 dark:text-white">
+                  Graphic Designer
+                </h4>
+                <p class="text-sm font-medium text-sky-600 dark:text-sky-400 mt-0.5">
+                  Creative Studio, Bangladesh
+                </p>
+                <ul class="mt-4 space-y-2.5 text-sm text-slate-600 dark:text-slate-300">
+                  <li class="flex items-start gap-2.5">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
+                    <span>Designed high-impact promotional print materials, social media kits, and bespoke vector art.</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-sky-400 shrink-0"></span>
+                    <span>Assisted in building comprehensive visual identity guidelines for diverse commercial brands.</span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right: Education, Software Mastery & Languages -->
+          <div class="lg:col-span-5 space-y-6">
+            <!-- Education -->
+            <div class="rounded-3xl p-6 sm:p-7 bg-white dark:bg-obsidian-800/75 border border-slate-200 dark:border-slate-800 space-y-4">
+              <h3 class="font-mono text-xs uppercase tracking-[0.2em] text-teal-600 dark:text-teal-400 font-semibold">
+                Academic Credentials
+              </h3>
+
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-obsidian-900/80 border border-slate-200/80 dark:border-slate-700/70">
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-display font-bold text-base text-slate-900 dark:text-white">
+                      B.Sc. in Multimedia &amp; Creative Technology
+                    </h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                      Visual communication, digital systems &amp; multimedia architecture
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-obsidian-900/80 border border-slate-200/80 dark:border-slate-700/70">
+                <div class="flex items-start gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4 class="font-display font-bold text-base text-slate-900 dark:text-white">
+                      Diploma in Graphic Design
+                    </h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+                      Commercial print production, typography &amp; vector illustration
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Software Mastery -->
+            <div class="rounded-3xl p-6 sm:p-7 bg-white dark:bg-obsidian-800/75 border border-slate-200 dark:border-slate-800 space-y-4">
+              <h3 class="font-mono text-xs uppercase tracking-[0.2em] text-teal-600 dark:text-teal-400 font-semibold">
+                Core Software Toolkit
+              </h3>
+              <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-3">
+                <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-slate-50 dark:bg-obsidian-900/80 border border-slate-200/80 dark:border-slate-700/70">
+                  <div class="w-11 h-11 rounded-xl bg-[#330000] border border-[#FF9A00]/60 text-[#FF9A00] font-display font-extrabold text-lg flex items-center justify-center shrink-0">Ai</div>
+                  <div>
+                    <p class="font-semibold text-sm text-slate-900 dark:text-white">Adobe Illustrator</p>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Logos, Vector Art &amp; Print Layouts</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-slate-50 dark:bg-obsidian-900/80 border border-slate-200/80 dark:border-slate-700/70">
+                  <div class="w-11 h-11 rounded-xl bg-[#001E36] border border-[#31A8FF]/60 text-[#31A8FF] font-display font-extrabold text-lg flex items-center justify-center shrink-0">Ps</div>
+                  <div>
+                    <p class="font-semibold text-sm text-slate-900 dark:text-white">Adobe Photoshop</p>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Mockups, Retouching &amp; Social Visuals</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3.5 p-3.5 rounded-2xl bg-slate-50 dark:bg-obsidian-900/80 border border-slate-200/80 dark:border-slate-700/70">
+                  <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#00C4CC] to-[#7D2AE8] text-white font-display font-extrabold text-lg flex items-center justify-center shrink-0">Cv</div>
+                  <div>
+                    <p class="font-semibold text-sm text-slate-900 dark:text-white">Canva</p>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Editable Client Templates &amp; Kits</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Languages -->
+            <div class="rounded-3xl p-6 sm:p-7 bg-white dark:bg-obsidian-800/75 border border-slate-200 dark:border-slate-800 space-y-4">
+              <h3 class="font-mono text-xs uppercase tracking-[0.2em] text-teal-600 dark:text-teal-400 font-semibold">
+                Languages
+              </h3>
+              <div class="space-y-3.5">
+                <div>
+                  <div class="flex justify-between text-sm mb-1.5">
+                    <span class="font-semibold text-slate-900 dark:text-white">English</span>
+                    <span class="font-mono text-xs text-teal-600 dark:text-teal-400">Professional</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-slate-200 dark:bg-obsidian-900 overflow-hidden">
+                    <div class="h-full w-[92%] rounded-full bg-gradient-to-r from-teal-400 to-sky-400"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between text-sm mb-1.5">
+                    <span class="font-semibold text-slate-900 dark:text-white">Bengali</span>
+                    <span class="font-mono text-xs text-sky-600 dark:text-sky-400">Native</span>
+                  </div>
+                  <div class="h-2 rounded-full bg-slate-200 dark:bg-obsidian-900 overflow-hidden">
+                    <div class="h-full w-full rounded-full bg-gradient-to-r from-sky-400 to-teal-400"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. STREAMLINED 4-STEP DESIGN PROCESS
+    ========================================================== -->
+    <section class="py-20 sm:py-24 border-t border-slate-200/70 dark:border-slate-800/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+          <span class="font-mono text-xs uppercase tracking-[0.24em] text-teal-600 dark:text-teal-400 font-semibold">
+            05 // Studio Methodology
+          </span>
+          <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-slate-950 dark:text-white">
+            From Concept to Print-Ready Perfection
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+          <!-- Step 1 -->
+          <div class="studio-card rounded-3xl p-6 bg-white/90 dark:bg-obsidian-800/65 border border-slate-200 dark:border-slate-800 hover:border-teal-400/50">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 font-mono font-bold text-sm mb-5">01</span>
+            <h3 class="font-display font-bold text-lg text-slate-950 dark:text-white">Discovery &amp; Brand Brief</h3>
+            <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              We align on your audience, brand personality, dimensions, and exact print or digital goals before a single vector is drawn.
+            </p>
+          </div>
+          <!-- Step 2 -->
+          <div class="studio-card rounded-3xl p-6 bg-white/90 dark:bg-obsidian-800/65 border border-slate-200 dark:border-slate-800 hover:border-teal-400/50">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-sky-500/15 text-sky-600 dark:text-sky-400 font-mono font-bold text-sm mb-5">02</span>
+            <h3 class="font-display font-bold text-lg text-slate-950 dark:text-white">Concept &amp; Vector Crafting</h3>
+            <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Original concepts are built cleanly in Adobe Illustrator and Photoshop with balanced typography, grids, and visual hierarchy.
+            </p>
+          </div>
+          <!-- Step 3 -->
+          <div class="studio-card rounded-3xl p-6 bg-white/90 dark:bg-obsidian-800/65 border border-slate-200 dark:border-slate-800 hover:border-teal-400/50">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 font-mono font-bold text-sm mb-5">03</span>
+            <h3 class="font-display font-bold text-lg text-slate-950 dark:text-white">Precision Refinement</h3>
+            <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Through transparent communication and realistic mockups, we fine-tune colors, spacing, and details until every pixel shines.
+            </p>
+          </div>
+          <!-- Step 4 -->
+          <div class="studio-card rounded-3xl p-6 bg-white/90 dark:bg-obsidian-800/65 border border-slate-200 dark:border-slate-800 hover:border-teal-400/50">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-sky-500/15 text-sky-600 dark:text-sky-400 font-mono font-bold text-sm mb-5">04</span>
+            <h3 class="font-display font-bold text-lg text-slate-950 dark:text-white">Print &amp; Digital Handover</h3>
+            <p class="mt-2.5 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Receive organized folders with CMYK 300 DPI print-ready files with bleed, editable sources (AI/EPS/PDF), and web-ready SVG/PNG assets.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. DIRECT CONTACT & COMMISSION HUB
+    ========================================================== -->
+    <section id="contact" class="py-20 sm:py-28 border-t border-slate-200/70 dark:border-slate-800/70 bg-slate-100/60 dark:bg-obsidian-950/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 items-start reveal">
+          <!-- Left Direct Channels -->
+          <div class="lg:col-span-5 space-y-6">
+            <div>
+              <span class="font-mono text-xs uppercase tracking-[0.24em] text-teal-600 dark:text-teal-400 font-semibold">
+                06 // Direct Commission Hub
+              </span>
+              <h2 class="mt-3 font-display font-extrabold text-3xl sm:text-4xl tracking-tight text-slate-950 dark:text-white">
+                Let's Craft Something Memorable.
+              </h2>
+              <p class="mt-3 text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">
+                Ready to elevate your brand identity, restaurant menu, or print collateral? Reach out directly or place an order via Fiverr.
+              </p>
+            </div>
+
+            <!-- Contact Info Cards -->
+            <div class="space-y-3.5">
+              <!-- Email -->
+              <div class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-white dark:bg-obsidian-800/80 border border-slate-200 dark:border-slate-800">
+                <a href="mailto:moshiurrahmanmd219@gmail.com" class="flex items-center gap-3.5 min-w-0 group">
+                  <div class="w-10 h-10 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="font-mono text-[10px] uppercase tracking-wider text-slate-500 dark:text-slate-400">Direct Email</p>
+                    <p class="text-sm font-semibold text-slate-900 dark:text-white truncate group-hover:text-teal-500 transition-colors">
+                      moshiurrahmanmd219@gmail.com
+                    </p>
+                  </div>
+                </a>
+                <button
+                  type="button"
+                  data-copy="moshiurrahmanmd219@gmail.com"
+                  class="copy-trigger p-2.5 rounded-xl bg-slate-100 dark:bg-obsidian-900 text-slate-600 dark:text-slate-300 hover:text-teal-500 shrink-0 transition-colors"
+                  aria-label="Copy Email Address"
+                >
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Phone / WhatsApp -->
+              <div class="flex items-center justify-between gap-3 p-4 rounded-2xl bg-white dark:bg-obsidian-800/80 border border-slate-200 dark:border-slate-800">
+                <a href="https://wa.me/8801707585170" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 min-w-0 group">
+                  <div class="w-10 h-10 rounded-xl bg-sky-500/15 text-sky-600 dark:text-sky-400 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                    </svg>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="font-mono text-[10px] uppercase tracking-wider text-slate-500 dark:text-slate-400">Phone &amp; WhatsApp</p>
+                    <p class="text-sm font-semibold text-slate-900 dark:text-white group-hover:text-sky-500 transition-colors">
+                      +8801707585170
+                    </p>
+                  </div>
+                </a>
+                <button
+                  type="button"
+                  data-copy="+8801707585170"
+                  class="copy-trigger p-2.5 rounded-xl bg-slate-100 dark:bg-obsidian-900 text-slate-600 dark:text-slate-300 hover:text-sky-500 shrink-0 transition-colors"
+                  aria-label="Copy Phone Number"
+                >
+                  <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                  </svg>
+                </button>
+              </div>
+
+              <!-- Location -->
+              <div class="flex items-center gap-3.5 p-4 rounded-2xl bg-white dark:bg-obsidian-800/80 border border-slate-200 dark:border-slate-800">
+                <div class="w-10 h-10 rounded-xl bg-slate-100 dark:bg-obsidian-900 text-slate-700 dark:text-slate-300 flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <p class="font-mono text-[10px] uppercase tracking-wider text-slate-500 dark:text-slate-400">Studio Base</p>
+                  <p class="text-sm font-semibold text-slate-900 dark:text-white">Dhaka, Bangladesh</p>
+                </div>
+              </div>
+
+              <!-- Platform Links: Fiverr & Behance -->
+              <div class="grid sm:grid-cols-2 gap-3.5 pt-1">
+                <a
+                  href="https://fiverr.com/mosiur_graphics"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-4 rounded-2xl bg-white dark:bg-obsidian-800/80 border border-slate-200 dark:border-slate-800 hover:border-teal-400/70 transition-all group"
+                >
+                  <div class="min-w-0">
+                    <p class="font-mono text-[10px] uppercase tracking-wider text-emerald-600 dark:text-emerald-400 font-semibold">Fiverr</p>
+                    <p class="text-xs font-semibold text-slate-900 dark:text-white truncate mt-0.5">fiverr.com/mosiur_graphics</p>
+                  </div>
+                  <svg class="w-4 h-4 text-slate-400 group-hover:text-teal-400 shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                  </svg>
+                </a>
+
+                <a
+                  href="https://behance.net/mosiur_rahman"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between p-4 rounded-2xl bg-white dark:bg-obsidian-800/80 border border-slate-200 dark:border-slate-800 hover:border-sky-400/70 transition-all group"
+                >
+                  <div class="min-w-0">
+                    <p class="font-mono text-[10px] uppercase tracking-wider text-sky-600 dark:text-sky-400 font-semibold">Behance</p>
+                    <p class="text-xs font-semibold text-slate-900 dark:text-white truncate mt-0.5">behance.net/mosiur_rahman</p>
+                  </div>
+                  <svg class="w-4 h-4 text-slate-400 group-hover:text-sky-400 shrink-0 ml-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Interactive Direct Inquiry Form -->
+          <div class="lg:col-span-7">
+            <form id="contact-form" novalidate class="rounded-3xl p-6 sm:p-8 lg:p-10 bg-white dark:bg-obsidian-800/80 border border-slate-200 dark:border-slate-800 shadow-xl space-y-5">
+              <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-700/70 pb-4">
+                <div>
+                  <h3 class="font-display font-bold text-xl text-slate-950 dark:text-white">Direct Project Inquiry</h3>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Typically responds within a few hours.</p>
+                </div>
+                <span class="font-mono text-[11px] px-2.5 py-1 rounded-lg bg-teal-500/10 text-teal-600 dark:text-teal-300 border border-teal-500/20">
+                  Direct Line
+                </span>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="contact-name" class="block text-xs font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">
+                    Your Name *
+                  </label>
+                  <input
+                    id="contact-name"
+                    type="text"
+                    required
+                    placeholder="Alex Morgan"
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-obsidian-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-teal-400 transition-colors"
+                  />
+                  <p id="err-name" class="hidden mt-1.5 text-xs text-rose-500">Please enter your name.</p>
+                </div>
+
+                <div>
+                  <label for="contact-email" class="block text-xs font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">
+                    Email Address *
+                  </label>
+                  <input
+                    id="contact-email"
+                    type="email"
+                    required
+                    placeholder="alex@company.com"
+                    class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-obsidian-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-teal-400 transition-colors"
+                  />
+                  <p id="err-email" class="hidden mt-1.5 text-xs text-rose-500">Please enter a valid email address.</p>
+                </div>
+              </div>
+
+              <div>
+                <label for="contact-service" class="block text-xs font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">
+                  Service of Interest
+                </label>
+                <select
+                  id="contact-service"
+                  class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-obsidian-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-teal-400 transition-colors"
+                >
+                  <option value="Signature Logo & Brand Identity Systems">01. Signature Logo &amp; Brand Identity Systems</option>
+                  <option value="Bespoke Restaurant & Hospitality Menus">02. Bespoke Restaurant &amp; Hospitality Menus</option>
+                  <option value="Printables & Promotional Collateral">03. Printables &amp; Promotional Collateral</option>
+                  <option value="Executive Business Cards & Stationery">04. Executive Business Cards &amp; Stationery</option>
+                  <option value="Precision Vector Illustration & Art">05. Precision Vector Illustration &amp; Art</option>
+                  <option value="Social Media Kits & Visual Assets">06. Social Media Kits &amp; Visual Assets</option>
+                  <option value="Custom Multi-Service Studio Package">Custom Multi-Service Studio Package</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="contact-message" class="block text-xs font-mono uppercase tracking-wider text-slate-600 dark:text-slate-400 mb-2">
+                  Project Details *
+                </label>
+                <textarea
+                  id="contact-message"
+                  rows="4"
+                  required
+                  placeholder="Tell me about your brand, deliverables needed, timeline, and goals..."
+                  class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-obsidian-900 border border-slate-200 dark:border-slate-700 text-sm text-slate-900 dark:text-white focus:outline-none focus:border-teal-400 transition-colors resize-none"
+                ></textarea>
+                <p id="err-message" class="hidden mt-1.5 text-xs text-rose-500">Please share a brief description of your project.</p>
+              </div>
+
+              <!-- Submit Actions -->
+              <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                <button
+                  type="submit"
+                  class="flex-1 py-3.5 px-6 rounded-xl font-semibold text-sm bg-slate-900 text-white dark:bg-gradient-to-r dark:from-teal-400 dark:to-sky-400 dark:text-obsidian-950 hover:opacity-95 shadow-md dark:shadow-glow-teal transition-all"
+                >
+                  Prepare &amp; Send via Email
+                </button>
+                <button
+                  id="contact-whatsapp-btn"
+                  type="button"
+                  class="py-3.5 px-6 rounded-xl font-semibold text-sm border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-obsidian-900 text-slate-800 dark:text-slate-100 hover:border-teal-400 transition-colors"
+                >
+                  Send via WhatsApp
+                </button>
+              </div>
+
+              <!-- Confirmation Banner -->
+              <div id="contact-success-box" class="hidden rounded-2xl p-4 bg-teal-500/10 border border-teal-500/30 text-sm text-teal-800 dark:text-teal-200">
+                <p class="font-semibold">Inquiry Prepared Successfully!</p>
+                <p class="text-xs mt-1 opacity-90">Your message has been formatted and opened in your preferred messaging client. You can also reach out directly at moshiurrahmanmd219@gmail.com.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       9. CLEAN STUDIO FOOTER
+  ========================================================== -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-obsidian-950 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="text-center md:text-left">
+          <p class="font-display font-extrabold text-lg tracking-wider text-slate-900 dark:text-white">
+            MD. MOSIUR RAHMAN<span class="text-teal-500">.</span>
+          </p>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">
+            &copy; 2026 Md. Mosiur Rahman. Graphic Designer &amp; Brand Identity Specialist &bull; Dhaka, Bangladesh.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-6 text-xs font-medium text-slate-600 dark:text-slate-400">
+          <a href="#services" class="hover:text-teal-500 transition-colors">Services</a>
+          <a href="#work" class="hover:text-teal-500 transition-colors">Work</a>
+          <a href="#experience" class="hover:text-teal-500 transition-colors">Experience</a>
+          <a href="#estimator" class="hover:text-teal-500 transition-colors">Estimator</a>
+          <a href="https://fiverr.com/mosiur_graphics" target="_blank" rel="noopener noreferrer" class="hover:text-teal-500 transition-colors">Fiverr</a>
+          <a href="https://behance.net/mosiur_rahman" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition-colors">Behance</a>
+        </div>
+
+        <a
+          href="#top"
+          aria-label="Back to Top"
+          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-800 text-xs font-mono text-slate-600 dark:text-slate-300 hover:border-teal-400 hover:text-teal-500 transition-colors"
+        >
+          <span>TOP</span>
+          <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 15.75l7.5-7.5 7.5 7.5" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       UNIVERSAL DETAIL MODAL (Used for Services & Case Studies)
+  ========================================================== -->
+  <div id="studio-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <!-- Backdrop -->
+    <div id="modal-backdrop" class="absolute inset-0 bg-slate-950/75 backdrop-blur-md"></div>
+
+    <!-- Modal Container -->
+    <div class="relative z-10 w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl bg-white dark:bg-obsidian-800 border border-slate-200 dark:border-slate-700 shadow-2xl">
+      <!-- Close Button -->
+      <button
+        id="modal-close-btn"
+        type="button"
+        aria-label="Close modal"
+        class="absolute top-4 right-4 z-20 p-2 rounded-xl bg-slate-100/90 dark:bg-obsidian-900/90 text-slate-700 dark:text-slate-200 hover:text-teal-500 transition-colors"
+      >
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+
+      <!-- Dynamic Modal Content -->
+      <div id="modal-content" class="p-6 sm:p-8"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       TOAST NOTIFICATION (Zero alert() policy)
+  ========================================================== -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 pointer-events-none opacity-0 translate-y-3 transition-all duration-300">
+    <div class="flex items-center gap-2.5 px-4 py-3 rounded-2xl bg-slate-900 dark:bg-obsidian-800 text-white border border-teal-400/40 shadow-xl">
+      <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+      <span id="toast-message" class="text-xs sm:text-sm font-medium">Copied to clipboard</span>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       STUDIO APPLICATION JAVASCRIPT
+  ========================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* -------------------------------------------------------
+         1. CURATED STUDIO DATA
+      ------------------------------------------------------- */
+      const STUDIO_SERVICES = [
+        {
+          id: 'logo-brand-identity',
+          number: '01',
+          featured: true,
+          spanClass: 'lg:col-span-6',
+          title: 'Signature Logo & Brand Identity Systems',
+          shortDesc: 'Custom vector logos, typographic architecture, color systems, and comprehensive visual brand guidelines engineered for immediate recognition.',
+          formats: ['AI', 'EPS', 'SVG', 'PDF', 'PNG'],
+          specs: 'Vector Master + Brand Guide PDF + Monochrome & Full-Color Variants',
+          deliverables: [
+            'Original custom logo concepts with clean geometric construction',
+            'Complete brand typography & color palette system (HEX, RGB, CMYK)',
+            'Logo usage guidelines, clear-space rules & light/dark lockups',
+            'Fully scalable vector source files & high-resolution transparent PNGs'
+          ],
+          icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>`
+        },
+        {
+          id: 'restaurant-menus',
+          number: '02',
+          featured: true,
+          spanClass: 'lg:col-span-6',
+          title: 'Bespoke Restaurant & Hospitality Menus',
+          shortDesc: 'Appetizing, high-converting dine-in, takeaway, and digital QR menu designs crafted with appetizing visual hierarchy and press-ready bleed specs.',
+          formats: ['CMYK', '300 DPI', 'PDF', 'AI', 'PNG'],
+          specs: 'Press-Ready CMYK PDF with 3mm Bleed & Crop Marks + Digital Screen Version',
+          deliverables: [
+            'Strategic menu engineering layout to spotlight signature high-margin dishes',
+            'Single-page, bi-fold, tri-fold, or multi-page booklet formats',
+            'Commercial print-ready PDF (CMYK, 300 DPI, outlined fonts, bleed)',
+            'Optimized digital PDF & social-ready menu previews'
+          ],
+          icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"/></svg>`
+        },
+        {
+          id: 'printables-collateral',
+          number: '03',
+          featured: false,
+          spanClass: 'lg:col-span-4',
+          title: 'Printables & Promotional Collateral',
+          shortDesc: 'Brochures, event posters, and commercial flyers engineered to exact printing press standards with sharp layout rhythm.',
+          formats: ['CMYK', 'PDF', 'AI', 'EPS'],
+          specs: '300 DPI Commercial Press Ready + Editable Source Files',
+          deliverables: [
+            'Bi-fold & tri-fold corporate or promotional brochures',
+            'High-impact posters, event flyers, and retail standees',
+            'Exact color calibration & bleed setup for zero printing surprises',
+            'Source files prepared in Adobe Illustrator & Photoshop'
+          ],
+          icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M6.72 13.829c-.24.03-.48.062-.72.096m.72-.096a42.415 42.415 0 0110.56 0m-10.56 0L6.34 18m10.94-4.171c.24.03.48.062.72.096m-.72-.096L17.66 18m0 0l.229 2.523a1.125 1.125 0 01-1.12 1.227H7.231c-.662 0-1.18-.568-1.12-1.227L6.34 18m11.318 0h1.091A2.25 2.25 0 0021 15.75V9.456c0-1.081-.768-2.015-1.837-2.175a48.055 48.055 0 00-1.913-.247M6.34 18H5.25A2.25 2.25 0 013 15.75V9.456c0-1.081.768-2.015 1.837-2.175a48.041 48.041 0 011.913-.247m10.5 0a48.536 48.536 0 00-10.5 0m10.5 0V3.375c0-.621-.504-1.125-1.125-1.125h-8.25c-.621 0-1.125.504-1.125 1.125v3.659M18 10.5h.008v.008H18V10.5zm-3 0h.008v.008H15V10.5z"/></svg>`
+        },
+        {
+          id: 'business-cards-stationery',
+          number: '04',
+          featured: false,
+          spanClass: 'lg:col-span-4',
+          title: 'Executive Business Cards & Stationery',
+          shortDesc: 'Cohesive corporate touchpoints including double-sided business cards, letterheads, envelopes, and branded folders.',
+          formats: ['AI', 'PDF', 'CMYK', 'PNG'],
+          specs: 'Standard 3.5×2 in & Custom Die-Cut Ready Print Suite',
+          deliverables: [
+            'Double-sided executive business card with optional QR integration',
+            'Matching A4/US Letter corporate letterhead & invoice template',
+            'Branded envelopes, email signatures & folder covers',
+            'Print-ready CMYK files compatible with Moo, Vistaprint & local presses'
+          ],
+          icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5z"/></svg>`
+        },
+        {
+          id: 'vector-illustration',
+          number: '05',
+          featured: false,
+          spanClass: 'lg:col-span-4',
+          title: 'Precision Vector Illustration & Art',
+          shortDesc: 'Infinitely scalable custom vector illustrations, emblems, badge art, and crisp line-art redraws with surgical anchor-point cleanliness.',
+          formats: ['SVG', 'AI', 'EPS', 'PNG'],
+          specs: '100% Hand-Crafted Bezier Paths — Zero Pixelation at Any Scale',
+          deliverables: [
+            'Bespoke editorial illustrations, icons, and mascot/emblem artwork',
+            'High-precision raster-to-vector tracing for legacy logos & signage',
+            'Clean layered vector files ready for embroidery, vinyl, or billboard print',
+            'Multiple colorways and transparent exports'
+          ],
+          icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L6.832 19.82a4.5 4.5 0 01-1.897 1.13l-2.685.8.8-2.685a4.5 4.5 0 011.13-1.897L16.863 4.487zm0 0L19.5 7.125"/></svg>`
+        },
+        {
+          id: 'social-media-kits',
+          number: '06',
+          featured: false,
+          spanClass: 'lg:col-span-12',
+          title: 'Social Media Kits & Digital Visual Assets',
+          shortDesc: 'Cohesive promotional banners, branded post templates, story kits, and editable Canva/Photoshop visual systems designed to unify your digital presence across every platform.',
+          formats: ['PNG', 'PSD', 'CANVA', 'RGB'],
+          specs: 'Multi-Platform Aspect Ratios (1:1, 4:5, 9:16, 16:9) + Editable Templates',
+          deliverables: [
+            'Cohesive profile headers & cover banners for LinkedIn, Facebook, YouTube & X',
+            'Scroll-stopping Instagram carousel & promotional campaign templates',
+            'Editable Canva & Adobe Photoshop master layouts for fast in-house updates',
+            'Consistent brand typography, framing & visual storytelling system'
+          ],
+          icon: `<svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"/></svg>`
+        }
+      ];
+
+      /* -------------------------------------------------------
+         2. CURATED PORTFOLIO CASE STUDIES (BESPOKE SVG/HTML MOCKUPS)
+      ------------------------------------------------------- */
+      const PORTFOLIO_WORKS = [
+        {
+          id: 'aurelia-identity',
+          title: 'Aurelia Botanicals — Identity System',
+          category: 'Brand Identity',
+          serviceId: 'logo-brand-identity',
+          year: '2026',
+          tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+          challenge: 'A luxury botanical skincare label needed an unmistakable monogram and cohesive identity board capable of translating seamlessly from embossed foil packaging to minimal digital storefronts.',
+          solution: 'Constructed an architectural geometric crest paired with a deep obsidian & champagne-gold palette, disciplined typographic ratios, and a 24-page visual identity guideline.',
+          deliverables: ['Primary & Secondary Logos', 'Brand Guidelines PDF', 'Color & Typography System', 'Packaging Lockups'],
+          mockupHtml: `
+            <div class="w-full h-full bg-[#0C111B] p-5 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(#D4AF37 0.7px, transparent 0.7px); background-size: 16px 16px;"></div>
+              <div class="relative z-10 flex items-center justify-between text-[9px] font-mono text-amber-200/70">
+                <span>IDENTITY BOARD 01</span>
+                <span>CMYK / PANTONE</span>
+              </div>
+              <div class="relative z-10 my-auto flex items-center justify-center py-3">
+                <div class="text-center">
+                  <svg viewBox="0 0 80 80" class="w-16 h-16 mx-auto mb-2" fill="none">
+                    <circle cx="40" cy="40" r="34" stroke="#EAB308" stroke-width="1.2" stroke-opacity="0.7"/>
+                    <path d="M40 14L58 58H22L40 14Z" stroke="#FEF08A" stroke-width="2"/>
+                    <circle cx="40" cy="43" r="8" stroke="#2DD4BF" stroke-width="1.6"/>
+                  </svg>
+                  <p class="font-display tracking-[0.28em] text-sm font-bold text-amber-100">AURELIA</p>
+                  <p class="font-mono text-[8px] tracking-[0.35em] text-amber-300/70 mt-0.5">BOTANICAL ATELIER</p>
+                </div>
+              </div>
+              <div class="relative z-10 grid grid-cols-4 gap-1.5">
+                <div class="h-4 rounded bg-[#090D16] border border-slate-700"></div>
+                <div class="h-4 rounded bg-[#1E293B]"></div>
+                <div class="h-4 rounded bg-[#D4AF37]"></div>
+                <div class="h-4 rounded bg-[#F5EFE6]"></div>
+              </div>
+            </div>
+          `
+        },
+        {
+          id: 'saffron-menu',
+          title: 'Saffron & Ember — Culinary Menu Suite',
+          category: 'Restaurant Menus',
+          serviceId: 'restaurant-menus',
+          year: '2026',
+          tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+          challenge: 'A contemporary fine-dining grill wanted to replace cluttered laminated menus with a refined print & QR menu layout that increases high-margin signature dish orders.',
+          solution: 'Engineered a balanced two-column editorial spread with clear section rhythm, warm copper accents, subtle culinary icons, and press-ready 300 DPI CMYK files with 3mm bleed.',
+          deliverables: ['A4 Dine-In Menu Spread', 'Tri-Fold Takeaway Menu', 'QR Digital PDF', 'CMYK Press-Ready Files'],
+          mockupHtml: `
+            <div class="w-full h-full bg-[#171210] p-4 flex items-center justify-center relative overflow-hidden">
+              <div class="w-full max-w-[235px] rounded-xl bg-[#FAF6F0] text-[#1C1917] p-4 shadow-2xl border border-amber-900/20">
+                <div class="flex items-center justify-between border-b border-amber-900/20 pb-2 mb-2.5">
+                  <div>
+                    <p class="font-display font-extrabold text-[11px] tracking-[0.2em] text-amber-950">SAFFRON &amp; EMBER</p>
+                    <p class="font-mono text-[7px] text-amber-800/80 uppercase">Chef's Tasting Menu</p>
+                  </div>
+                  <span class="w-5 h-5 rounded-full border border-amber-700/60 flex items-center justify-center font-mono text-[7px] text-amber-900">SE</span>
+                </div>
+                <div class="grid grid-cols-2 gap-3 text-[8px]">
+                  <div class="space-y-1.5">
+                    <p class="font-mono text-[7px] font-bold text-amber-800 uppercase tracking-wider">Starters</p>
+                    <div class="flex justify-between"><span>Charred Burrata</span><span class="font-mono font-semibold">$14</span></div>
+                    <div class="flex justify-between"><span>Smoked Lamb Skewers</span><span class="font-mono font-semibold">$18</span></div>
+                    <div class="flex justify-between"><span>Saffron Bisque</span><span class="font-mono font-semibold">$13</span></div>
+                  </div>
+                  <div class="space-y-1.5 border-l border-amber-900/15 pl-2.5">
+                    <p class="font-mono text-[7px] font-bold text-amber-800 uppercase tracking-wider">Wood Fire</p>
+                    <div class="flex justify-between"><span>Wagyu Ribeye</span><span class="font-mono font-semibold">$46</span></div>
+                    <div class="flex justify-between"><span>Glazed Sea Bass</span><span class="font-mono font-semibold">$34</span></div>
+                    <div class="flex justify-between"><span>Truffle Risotto</span><span class="font-mono font-semibold">$27</span></div>
+                  </div>
+                </div>
+                <div class="mt-3 pt-1.5 border-t border-amber-900/15 flex justify-between font-mono text-[6.5px] text-amber-900/60">
+                  <span>PRINT BLEED 3MM</span>
+                  <span>300 DPI CMYK</span>
+                </div>
+              </div>
+            </div>
+          `
+        },
+        {
+          id: 'vertex-stationery',
+          title: 'Vertex Architects — Executive Stationery',
+          category: 'Printables',
+          serviceId: 'business-cards-stationery',
+          year: '2025',
+          tools: ['Adobe Illustrator', 'Adobe Photoshop'],
+          challenge: 'An architectural consultancy required crisp, minimalist business cards and corporate stationery reflecting structural precision and modern restraint.',
+          solution: 'Created a layered front-and-back obsidian & cyan card system paired with Swiss-grid A4 letterhead templates and calibrated CMYK print specifications.',
+          deliverables: ['Double-Sided Business Cards', 'Corporate Letterhead', 'DL Envelope & Folder', 'Print Production Package'],
+          mockupHtml: `
+            <div class="w-full h-full bg-gradient-to-br from-slate-900 via-[#0E172A] to-slate-950 p-5 flex items-center justify-center relative overflow-hidden">
+              <!-- Back Card -->
+              <div class="w-44 h-28 rounded-xl bg-teal-400 text-slate-950 p-3.5 shadow-xl transform -rotate-6 -translate-x-5 -translate-y-4 flex flex-col justify-between">
+                <div class="flex justify-between items-start">
+                  <span class="font-display font-extrabold text-xs tracking-wider">VERTEX</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 18L12 5l8 13H4z"/></svg>
+                </div>
+                <p class="font-mono text-[7px] uppercase tracking-widest opacity-80">Architecture &bull; Urban Craft</p>
+              </div>
+              <!-- Front Card -->
+              <div class="absolute w-44 h-28 rounded-xl bg-[#090D16] text-white border border-slate-700 p-3.5 shadow-2xl transform rotate-3 translate-x-6 translate-y-5 flex flex-col justify-between">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-sm bg-teal-400"></span>
+                  <span class="font-display font-bold text-[10px] tracking-wider">VERTEX STUDIO</span>
+                </div>
+                <div class="space-y-0.5">
+                  <p class="text-[9px] font-semibold text-white">Principal Director</p>
+                  <p class="font-mono text-[7px] text-slate-400">studio@vertexarch.co</p>
+                  <p class="font-mono text-[7px] text-teal-400">3.5 &times; 2.0 IN &bull; SPOT UV</p>
+                </div>
+              </div>
+            </div>
+          `
+        },
+        {
+          id: 'kinetic-poster',
+          title: 'Kinetic Dhaka — Geometric Vector Series',
+          category: 'Vector Art',
+          serviceId: 'vector-illustration',
+          year: '2025',
+          tools: ['Adobe Illustrator'],
+          challenge: 'A cultural design festival commissioned a bold, scalable vector poster series capable of spanning massive outdoor banners and crisp digital social campaigns.',
+          solution: 'Crafted an intricate Swiss-Bauhaus vector artwork system using precision concentric arcs, high-contrast cyan & coral geometry, and modular typographic grids.',
+          deliverables: ['Scalable Vector Master (AI/SVG)', 'A2 Exhibition Posters', 'Large-Format Banner Art', 'Color Variants'],
+          mockupHtml: `
+            <div class="w-full h-full bg-[#0B1120] p-4 flex items-center justify-center relative overflow-hidden">
+              <div class="w-36 h-48 rounded-lg bg-[#F8FAFC] p-3 shadow-2xl flex flex-col justify-between relative overflow-hidden">
+                <div class="flex justify-between font-mono text-[6.5px] text-slate-900 font-bold">
+                  <span>EXPO // 2026</span>
+                  <span>DHAKA</span>
+                </div>
+                <svg viewBox="0 0 120 120" class="w-full h-28" fill="none">
+                  <circle cx="48" cy="60" r="36" fill="#0EA5E9"/>
+                  <path d="M48 24A36 36 0 0184 60H48V24Z" fill="#090D16"/>
+                  <circle cx="80" cy="76" r="24" fill="#2DD4BF" fill-opacity="0.9"/>
+                  <rect x="20" y="76" width="52" height="14" fill="#090D16"/>
+                  <line x1="12" y1="24" x2="108" y2="24" stroke="#090D16" stroke-width="1.5"/>
+                </svg>
+                <div class="border-t border-slate-900 pt-1.5 flex justify-between items-end">
+                  <span class="font-display font-extrabold text-[10px] leading-none text-slate-950">KINETIC<br/>FORM</span>
+                  <span class="font-mono text-[6px] text-slate-600">VECTOR SVG</span>
+                </div>
+              </div>
+            </div>
+          `
+        },
+        {
+          id: 'nova-social-kit',
+          title: 'Nova Roastery — Social Media Brand Kit',
+          category: 'Brand Identity',
+          serviceId: 'social-media-kits',
+          year: '2026',
+          tools: ['Adobe Photoshop', 'Canva', 'Adobe Illustrator'],
+          challenge: 'A specialty coffee roastery lacked visual consistency across Instagram, Facebook, and promotional campaigns, slowing down weekly product launches.',
+          solution: 'Developed a modular 18-piece social media visual kit with reusable Canva & Photoshop templates, cohesive typography rules, and bold product framing.',
+          deliverables: ['18 Editable Post & Story Templates', 'Platform Cover Banners', 'Canva Master Link', 'Brand Visual Playbook'],
+          mockupHtml: `
+            <div class="w-full h-full bg-[#101624] p-4 flex items-center justify-center gap-3 relative overflow-hidden">
+              <div class="w-28 h-28 rounded-xl bg-gradient-to-br from-teal-400 to-sky-500 p-3 text-slate-950 flex flex-col justify-between shadow-lg">
+                <span class="font-mono text-[7px] font-bold uppercase tracking-wider">Single Origin</span>
+                <div>
+                  <p class="font-display font-extrabold text-sm leading-tight">NOVA<br/>ROAST.</p>
+                  <p class="font-mono text-[7px] mt-1">1:1 FEED KIT</p>
+                </div>
+              </div>
+              <div class="w-24 h-36 rounded-xl bg-[#090D16] border border-slate-700 p-2.5 text-white flex flex-col justify-between shadow-xl">
+                <div class="flex items-center gap-1">
+                  <span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>
+                  <span class="font-mono text-[6px] text-slate-400">STORY 9:16</span>
+                </div>
+                <div class="my-auto text-center">
+                  <div class="w-10 h-10 mx-auto rounded-full border-2 border-teal-400/70 flex items-center justify-center font-display font-bold text-xs text-teal-300">NR</div>
+                  <p class="font-display font-bold text-[9px] mt-2">FRESH DROP</p>
+                </div>
+                <div class="py-1 rounded bg-teal-400 text-slate-950 font-mono text-[6.5px] font-bold text-center">SHOP NOW</div>
+              </div>
+            </div>
+          `
+        },
+        {
+          id: 'monolith-monogram',
+          title: 'Monolith Labs — Geometric Emblem System',
+          category: 'Vector Art',
+          serviceId: 'logo-brand-identity',
+          year: '2026',
+          tools: ['Adobe Illustrator'],
+          challenge: 'A technology & audio hardware startup needed an iconic geometric monogram that reads clearly at 16px app-icon scale and on laser-etched aluminum hardware.',
+          solution: 'Engineered an isometric hexagonal emblem constructed on a strict 30-degree geometric grid with optically balanced strokes and clean single-color hardware stencils.',
+          deliverables: ['Isometric Logo Grid', 'App Icon & Favicon Suite', 'Hardware Etching Vector', 'Brand Mark Manual'],
+          mockupHtml: `
+            <div class="w-full h-full bg-[#070B14] p-5 flex flex-col justify-between relative overflow-hidden">
+              <div class="absolute inset-0 opacity-20" style="background-image: linear-gradient(30deg, #38BDF8 1px, transparent 1px), linear-gradient(150deg, #38BDF8 1px, transparent 1px); background-size: 26px 26px;"></div>
+              <div class="relative z-10 flex justify-between font-mono text-[8px] text-sky-300/80">
+                <span>GRID: 30° ISO</span>
+                <span>STROKE: 6PT</span>
+              </div>
+              <div class="relative z-10 my-auto flex justify-center">
+                <svg viewBox="0 0 120 100" class="w-28 h-24" fill="none">
+                  <polygon points="60,8 102,32 102,72 60,96 18,72 18,32" stroke="#0EA5E9" stroke-width="1.4" stroke-dasharray="3 3"/>
+                  <path d="M32 68V34L60 50L88 34V68" stroke="#F8FAFC" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter"/>
+                  <path d="M60 50V82" stroke="#2DD4BF" stroke-width="6" stroke-linecap="square"/>
+                  <circle cx="60" cy="50" r="3.5" fill="#070B14" stroke="#2DD4BF" stroke-width="2"/>
+                </svg>
+              </div>
+              <div class="relative z-10 flex justify-between items-center font-mono text-[8px] text-slate-400">
+                <span class="text-white font-display font-bold tracking-widest text-[10px]">MONOLITH</span>
+                <span class="text-teal-400">AI &bull; EPS &bull; SVG</span>
+              </div>
+            </div>
+          `
+        }
+      ];
+
+      /* -------------------------------------------------------
+         3. APPLICATION STATE
+      ------------------------------------------------------- */
+      const state = {
+        selectedServices: new Set(['logo-brand-identity']),
+        activeFilter: 'All',
+        nodesVisible: true,
+        bleedVisible: true
+      };
+
+      /* -------------------------------------------------------
+         4. HELPER UTILITIES (Toast, Safe Iframe Clipboard)
+      ------------------------------------------------------- */
+      let toastTimer = null;
+      function showToast(message) {
+        const toast = document.getElementById('toast');
+        const msgEl = document.getElementById('toast-message');
+        if (!toast || !msgEl) return;
+        msgEl.textContent = message;
+        toast.classList.remove('opacity-0', 'translate-y-3', 'pointer-events-none');
+        toast.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.add('opacity-0', 'translate-y-3', 'pointer-events-none');
+          toast.classList.remove('opacity-100', 'translate-y-0');
+        }, 2800);
+      }
+
+      // Iframe-safe clipboard helper using execCommand('copy')
+      function copyToClipboard(text, successMsg) {
+        try {
+          const textarea = document.createElement('textarea');
+          textarea.value = text;
+          textarea.setAttribute('readonly', '');
+          textarea.style.position = 'fixed';
+          textarea.style.top = '-9999px';
+          textarea.style.left = '-9999px';
+          document.body.appendChild(textarea);
+          textarea.select();
+          textarea.setSelectionRange(0, textarea.value.length);
+          const copied = document.execCommand('copy');
+          document.body.removeChild(textarea);
+          showToast(copied ? (successMsg || 'Copied to clipboard!') : 'Unable to copy automatically.');
+        } catch (err) {
+          showToast('Copy unavailable in this browser context.');
+        }
+      }
+
+      /* -------------------------------------------------------
+         5. THEME TOGGLE (DARK / LIGHT)
+      ------------------------------------------------------- */
+      function initTheme() {
+        const html = document.documentElement;
+        const toggleBtn = document.getElementById('theme-toggle');
+        try {
+          const saved = localStorage.getItem('mosiur_studio_theme');
+          if (saved === 'light') {
+            html.classList.remove('dark');
+          } else {
+            html.classList.add('dark');
+          }
+        } catch (e) {
+          html.classList.add('dark');
+        }
+
+        if (toggleBtn) {
+          toggleBtn.addEventListener('click', () => {
+            const isDark = html.classList.toggle('dark');
+            try {
+              localStorage.setItem('mosiur_studio_theme', isDark ? 'dark' : 'light');
+            } catch (e) {}
+            showToast(isDark ? 'Switched to Obsidian Dark Studio' : 'Switched to Editorial Light Mode');
+          });
+        }
+      }
+
+      /* -------------------------------------------------------
+         6. MOBILE MENU HANDLER
+      ------------------------------------------------------- */
+      function initMobileMenu() {
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('hamburger-open');
+        const iconClose = document.getElementById('hamburger-close');
+        if (!btn || !menu) return;
+
+        function toggleMenu(forceClose = false) {
+          const willOpen = forceClose ? false : menu.classList.contains('hidden');
+          menu.classList.toggle('hidden', !willOpen);
+          iconOpen.classList.toggle('hidden', willOpen);
+          iconClose.classList.toggle('hidden', !willOpen);
+          btn.setAttribute('aria-expanded', String(willOpen));
+        }
+
+        btn.addEventListener('click', () => toggleMenu());
+        document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+          link.addEventListener('click', () => toggleMenu(true));
+        });
+      }
+
+      /* -------------------------------------------------------
+         7. INTERACTIVE HERO ARTBOARD CONTROLS
+      ------------------------------------------------------- */
+      function initHeroArtboard() {
+        const nodesBtn = document.getElementById('toggle-nodes-btn');
+        const bleedBtn = document.getElementById('toggle-bleed-btn');
+        const vectorNodes = document.getElementById('hero-vector-nodes');
+        const anchorPoints = document.getElementById('hero-anchor-points');
+        const bleedGuides = document.getElementById('hero-bleed-guides');
+
+        const logoPrimary = document.getElementById('hero-logo-primary');
+        const logoSecondary = document.getElementById('hero-logo-secondary');
+        const swatchLabel = document.getElementById('swatch-label');
+        const swatchBtns = document.querySelectorAll('.swatch-btn');
+
+        const SWATCHES = {
+          teal: { primary: '#2DD4BF', secondary: '#0EA5E9', label: '#2DD4BF / #0EA5E9', ring: 'ring-teal-400' },
+          gold: { primary: '#FCD34D', secondary: '#F59E0B', label: '#FCD34D / #F59E0B', ring: 'ring-amber-400' },
+          crimson: { primary: '#FB7185', secondary: '#FB923C', label: '#FB7185 / #FB923C', ring: 'ring-rose-400' }
+        };
+
+        if (nodesBtn) {
+          nodesBtn.addEventListener('click', () => {
+            state.nodesVisible = !state.nodesVisible;
+            nodesBtn.textContent = state.nodesVisible ? 'Nodes: ON' : 'Nodes: OFF';
+            const op = state.nodesVisible ? '1' : '0';
+            if (vectorNodes) vectorNodes.style.opacity = op;
+            if (anchorPoints) anchorPoints.style.opacity = op;
+          });
+        }
+
+        if (bleedBtn) {
+          bleedBtn.addEventListener('click', () => {
+            state.bleedVisible = !state.bleedVisible;
+            bleedBtn.textContent = state.bleedVisible ? 'Bleed: ON' : 'Bleed: OFF';
+            if (bleedGuides) bleedGuides.style.opacity = state.bleedVisible ? '1' : '0';
+          });
+        }
+
+        swatchBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const key = btn.dataset.swatch;
+            const palette = SWATCHES[key];
+            if (!palette) return;
+            if (logoPrimary) logoPrimary.setAttribute('stroke', palette.primary);
+            if (logoSecondary) logoSecondary.setAttribute('stroke', palette.secondary);
+            if (swatchLabel) swatchLabel.textContent = palette.label;
+
+            swatchBtns.forEach((b) => b.classList.remove('ring-2', 'ring-teal-400', 'ring-amber-400', 'ring-rose-400'));
+            btn.classList.add('ring-2', palette.ring);
+          });
+        });
+      }
+
+      /* -------------------------------------------------------
+         8. RENDER SERVICES BENTO GRID & SYNC SCOPE
+      ------------------------------------------------------- */
+      function renderServices() {
+        const grid = document.getElementById('services-grid');
+        if (!grid) return;
+
+        grid.innerHTML = STUDIO_SERVICES.map((svc) => {
+          const isAdded = state.selectedServices.has(svc.id);
+          const formatTags = svc.formats
+            .map((fmt) => `<span class="px-2 py-0.5 rounded-md font-mono text-[10px] bg-slate-100 dark:bg-obsidian-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700/80">${fmt}</span>`)
+            .join('');
+
+          return `
+            <article class="studio-card ${svc.spanClass} flex flex-col justify-between rounded-3xl p-6 sm:p-7 bg-white/90 dark:bg-obsidian-800/75 border ${isAdded ? 'border-teal-500/70 dark:border-teal-400/70 shadow-glow-teal' : 'border-slate-200 dark:border-slate-800 hover:border-teal-400/50'}">
+              <div>
+                <div class="flex items-start justify-between gap-4 mb-5">
+                  <div class="w-12 h-12 rounded-2xl bg-teal-500/10 dark:bg-teal-400/10 border border-teal-500/20 text-teal-600 dark:text-teal-400 flex items-center justify-center">
+                    ${svc.icon}
+                  </div>
+                  <div class="flex items-center gap-2">
+                    ${svc.featured ? '<span class="px-2.5 py-1 rounded-full font-mono text-[10px] uppercase tracking-wider bg-sky-500/15 text-sky-600 dark:text-sky-300 border border-sky-500/25">Flagship</span>' : ''}
+                    <span class="font-mono text-xs font-bold text-slate-400 dark:text-slate-500">${svc.number}</span>
+                  </div>
+                </div>
+
+                <h3 class="font-display font-bold text-xl sm:text-2xl text-slate-950 dark:text-white leading-snug">
+                  ${svc.title}
+                </h3>
+                <p class="mt-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  ${svc.shortDesc}
+                </p>
+
+                <div class="mt-5 flex flex-wrap gap-1.5">
+                  ${formatTags}
+                </div>
+              </div>
+
+              <div class="mt-6 pt-5 border-t border-slate-200/80 dark:border-slate-700/60 flex flex-wrap items-center justify-between gap-3">
+                <button
+                  type="button"
+                  data-service-detail="${svc.id}"
+                  class="text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-300 hover:text-teal-600 dark:hover:text-teal-400 inline-flex items-center gap-1.5 transition-colors"
+                >
+                  <span>Deliverables &amp; Specs</span>
+                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  data-toggle-scope="${svc.id}"
+                  class="px-4 py-2 rounded-xl font-semibold text-xs transition-all ${
+                    isAdded
+                      ? 'bg-teal-500/15 text-teal-700 dark:text-teal-300 border border-teal-500/40'
+                      : 'bg-slate-900 text-white dark:bg-obsidian-900 dark:text-slate-100 border border-slate-700 hover:border-teal-400 hover:text-teal-300'
+                  }"
+                >
+                  ${isAdded ? '✓ Added to Scope' : '+ Add to Scope'}
+                </button>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        // Bind detail modal & scope toggles
+        grid.querySelectorAll('[data-service-detail]').forEach((btn) => {
+          btn.addEventListener('click', () => openServiceModal(btn.dataset.serviceDetail));
+        });
+        grid.querySelectorAll('[data-toggle-scope]').forEach((btn) => {
+          btn.addEventListener('click', () => toggleServiceInScope(btn.dataset.toggleScope));
+        });
+      }
+
+      /* -------------------------------------------------------
+         9. RENDER FILTERABLE PORTFOLIO GALLERY
+      ------------------------------------------------------- */
+      function renderPortfolio() {
+        const grid = document.getElementById('portfolio-grid');
+        if (!grid) return;
+
+        const filtered = state.activeFilter === 'All'
+          ? PORTFOLIO_WORKS
+          : PORTFOLIO_WORKS.filter((item) => item.category === state.activeFilter);
+
+        grid.innerHTML = filtered.map((work) => `
+          <article
+            data-work-id="${work.id}"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect ${work.title} case study"
+            class="studio-card group cursor-pointer rounded-3xl overflow-hidden bg-white dark:bg-obsidian-800/80 border border-slate-200 dark:border-slate-800 hover:border-teal-400/60 shadow-sm focus:outline-none focus:ring-2 focus:ring-teal-400"
+          >
+            <!-- Bespoke Graphic Design Mockup Viewport -->
+            <div class="aspect-[4/3] w-full overflow-hidden border-b border-slate-200/80 dark:border-slate-800 relative">
+              <div class="w-full h-full transition-transform duration-500 group-hover:scale-[1.03]">
+                ${work.mockupHtml}
+              </div>
+              <div class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-slate-950/75 backdrop-blur-md border border-white/10 font-mono text-[10px] text-teal-300">
+                ${work.category}
+              </div>
+            </div>
+
+            <!-- Card Metadata -->
+            <div class="p-5 sm:p-6">
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <span class="font-mono text-[11px] text-slate-500 dark:text-slate-400">${work.tools.join(' • ')}</span>
+                <span class="font-mono text-[11px] text-slate-400">${work.year}</span>
+              </div>
+              <h3 class="font-display font-bold text-lg text-slate-950 dark:text-white group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">
+                ${work.title}
+              </h3>
+              <p class="mt-2 text-xs font-semibold text-teal-600 dark:text-teal-400 inline-flex items-center gap-1">
+                <span>View Case Study</span>
+                <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </p>
+            </div>
+          </article>
+        `).join('');
+
+        grid.querySelectorAll('[data-work-id]').forEach((card) => {
+          const open = () => openPortfolioModal(card.dataset.workId);
+          card.addEventListener('click', open);
+          card.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              open();
+            }
+          });
+        });
+      }
+
+      function initPortfolioFilters() {
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            state.activeFilter = btn.dataset.filter;
+            filterBtns.forEach((b) => {
+              const active = b.dataset.filter === state.activeFilter;
+              b.className = active
+                ? 'filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-slate-900 text-white dark:bg-teal-400 dark:text-obsidian-950'
+                : 'filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all bg-white dark:bg-obsidian-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 hover:border-teal-400';
+            });
+            renderPortfolio();
+          });
+        });
+      }
+
+      /* -------------------------------------------------------
+         10. PROJECT SCOPE & QUOTE BUILDER
+      ------------------------------------------------------- */
+      function toggleServiceInScope(serviceId, silent = false) {
+        if (state.selectedServices.has(serviceId)) {
+          state.selectedServices.delete(serviceId);
+          if (!silent) showToast('Removed from project scope.');
+        } else {
+          state.selectedServices.add(serviceId);
+          if (!silent) showToast('Added to your project scope!');
+        }
+        renderServices();
+        renderScopeBuilder();
+      }
+
+      function renderScopeBuilder() {
+        const listEl = document.getElementById('scope-services-list');
+        const summaryItemsEl = document.getElementById('scope-summary-items');
+        const countPill = document.getElementById('summary-count-pill');
+        const navBadge = document.getElementById('nav-scope-badge');
+        const mobileBadge = document.getElementById('mobile-scope-badge');
+        const filesEl = document.getElementById('summary-files');
+        const timelineEl = document.getElementById('summary-timeline');
+        const formatEl = document.getElementById('summary-format');
+
+        // Render checkboxes
+        if (listEl) {
+          listEl.innerHTML = STUDIO_SERVICES.map((svc) => {
+            const checked = state.selectedServices.has(svc.id);
+            return `
+              <button
+                type="button"
+                data-scope-card="${svc.id}"
+                class="text-left p-4 rounded-2xl border transition-all flex items-start gap-3 ${
+                  checked
+                    ? 'border-teal-500 bg-teal-500/10 dark:bg-teal-400/10'
+                    : 'border-slate-200 dark:border-slate-700 bg-slate-50/70 dark:bg-obsidian-900/60 hover:border-teal-400/50'
+                }"
+              >
+                <span class="mt-0.5 w-5 h-5 rounded-md flex items-center justify-center shrink-0 border ${
+                  checked
+                    ? 'bg-teal-500 border-teal-500 text-white dark:text-obsidian-950'
+                    : 'border-slate-300 dark:border-slate-600'
+                }">
+                  ${checked ? '<svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>' : ''}
+                </span>
+                <div class="min-w-0">
+                  <p class="font-semibold text-xs sm:text-sm text-slate-900 dark:text-white leading-snug">${svc.title}</p>
+                  <p class="font-mono text-[10px] text-slate-500 dark:text-slate-400 mt-1">${svc.formats.join(' • ')}</p>
+                </div>
+              </button>
+            `;
+          }).join('');
+
+          listEl.querySelectorAll('[data-scope-card]').forEach((card) => {
+            card.addEventListener('click', () => toggleServiceInScope(card.dataset.scopeCard, true));
+          });
+        }
+
+        // Update counts
+        const selectedArray = STUDIO_SERVICES.filter((s) => state.selectedServices.has(s.id));
+        const count = selectedArray.length;
+
+        if (countPill) countPill.textContent = `${count} Selected`;
+        [navBadge, mobileBadge].forEach((badge) => {
+          if (!badge) return;
+          badge.textContent = String(count);
+          badge.classList.toggle('hidden', count === 0);
+        });
+
+        // Update summary list
+        if (summaryItemsEl) {
+          if (count === 0) {
+            summaryItemsEl.innerHTML = `
+              <div class="py-6 text-center text-xs text-slate-400">
+                Select one or more curated services on the left to compile your tailored design brief.
+              </div>
+            `;
+          } else {
+            summaryItemsEl.innerHTML = selectedArray.map((svc) => `
+              <div class="flex items-start justify-between gap-3 text-sm">
+                <div class="flex items-start gap-2.5">
+                  <span class="font-mono text-xs text-teal-400 mt-0.5">${svc.number}</span>
+                  <div>
+                    <p class="font-medium text-slate-100 leading-snug">${svc.title}</p>
+                    <p class="font-mono text-[10px] text-slate-400 mt-0.5">${svc.specs}</p>
+                  </div>
+                </div>
+                <button type="button" data-remove-scope="${svc.id}" class="text-slate-500 hover:text-rose-400 text-xs p-1" aria-label="Remove ${svc.title}">&times;</button>
+              </div>
+            `).join('');
+
+            summaryItemsEl.querySelectorAll('[data-remove-scope]').forEach((btn) => {
+              btn.addEventListener('click', () => toggleServiceInScope(btn.dataset.removeScope, true));
+            });
+          }
+        }
+
+        // Aggregate file formats
+        if (filesEl) {
+          const allFormats = new Set();
+          selectedArray.forEach((s) => s.formats.forEach((f) => allFormats.add(f)));
+          filesEl.textContent = allFormats.size ? Array.from(allFormats).join(', ') : 'Select services above';
+        }
+
+        // Sync timeline & format text
+        const chosenTimeline = document.querySelector('input[name="timeline"]:checked');
+        const chosenFormat = document.getElementById('scope-format-pref');
+        if (timelineEl && chosenTimeline) timelineEl.textContent = chosenTimeline.value;
+        if (formatEl && chosenFormat) formatEl.textContent = chosenFormat.value;
+      }
+
+      function compileScopeBriefText() {
+        const selectedArray = STUDIO_SERVICES.filter((s) => state.selectedServices.has(s.id));
+        const brandName = (document.getElementById('scope-brand-name')?.value || '').trim();
+        const timeline = document.querySelector('input[name="timeline"]:checked')?.value || 'Standard Studio';
+        const formatPref = document.getElementById('scope-format-pref')?.value || 'Print + Digital Full Package';
+        const notes = (document.getElementById('scope-notes')?.value || '').trim();
+
+        const serviceList = selectedArray.length
+          ? selectedArray.map((s) => `- ${s.number}. ${s.title} (${s.formats.join('/')})`).join('\n')
+          : '- General Graphic Design / Brand Consultation';
+
+        return [
+          'Hello Md. Mosiur Rahman,',
+          '',
+          'I would like to commission a project with the following studio scope:',
+          brandName ? `Brand / Business: ${brandName}` : null,
+          '',
+          'Selected Curated Services:',
+          serviceList,
+          '',
+          `Preferred Turnaround: ${timeline}`,
+          `Output Preference: ${formatPref}`,
+          notes ? `\nProject Notes:\n${notes}` : null,
+          '',
+          'Looking forward to discussing timeline and quote!'
+        ].filter((line) => line !== null).join('\n');
+      }
+
+      function initScopeControls() {
+        document.querySelectorAll('input[name="timeline"]').forEach((radio) => {
+          radio.addEventListener('change', renderScopeBuilder);
+        });
+        document.getElementById('scope-format-pref')?.addEventListener('change', renderScopeBuilder);
+
+        document.getElementById('clear-scope-btn')?.addEventListener('click', () => {
+          state.selectedServices.clear();
+          renderServices();
+          renderScopeBuilder();
+          showToast('Project scope cleared.');
+        });
+
+        document.getElementById('dispatch-whatsapp-btn')?.addEventListener('click', () => {
+          const text = compileScopeBriefText();
+          const url = `https://wa.me/8801707585170?text=${encodeURIComponent(text)}`;
+          window.open(url, '_blank', 'noopener,noreferrer');
+          showToast('Opening WhatsApp with your project brief...');
+        });
+
+        document.getElementById('dispatch-email-btn')?.addEventListener('click', () => {
+          const text = compileScopeBriefText();
+          const brandName = (document.getElementById('scope-brand-name')?.value || 'New Brand').trim();
+          const subject = `Design Project Brief — ${brandName}`;
+          window.location.href = `mailto:moshiurrahmanmd219@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
+          showToast('Opening your email client with the brief...');
+        });
+
+        document.getElementById('copy-brief-btn')?.addEventListener('click', () => {
+          copyToClipboard(compileScopeBriefText(), 'Structured project brief copied!');
+        });
+      }
+
+      /* -------------------------------------------------------
+         11. STUDIO MODAL ENGINE (SERVICES & CASE STUDIES)
+      ------------------------------------------------------- */
+      const modalEl = document.getElementById('studio-modal');
+      const modalContentEl = document.getElementById('modal-content');
+
+      function openModal(html) {
+        if (!modalEl || !modalContentEl) return;
+        modalContentEl.innerHTML = html;
+        modalEl.classList.remove('hidden');
+        modalEl.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeModal() {
+        if (!modalEl) return;
+        modalEl.classList.add('hidden');
+        modalEl.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      function openServiceModal(serviceId) {
+        const svc = STUDIO_SERVICES.find((s) => s.id === serviceId);
+        if (!svc) return;
+        const isAdded = state.selectedServices.has(svc.id);
+
+        openModal(`
+          <div class="space-y-6">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 rounded-2xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center">
+                ${svc.icon}
+              </div>
+              <div>
+                <p class="font-mono text-xs text-teal-600 dark:text-teal-400 font-semibold">SERVICE ${svc.number}</p>
+                <h3 id="modal-title" class="font-display font-bold text-xl sm:text-2xl text-slate-950 dark:text-white">${svc.title}</h3>
+              </div>
+            </div>
+
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">${svc.shortDesc}</p>
+
+            <div class="rounded-2xl p-4 bg-slate-50 dark:bg-obsidian-900 border border-slate-200 dark:border-slate-700/70">
+              <p class="font-mono text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">Technical Output Standard</p>
+              <p class="text-sm font-semibold text-slate-900 dark:text-teal-300">${svc.specs}</p>
+            </div>
+
+            <div>
+              <h4 class="font-mono text-xs uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3">What's Included</h4>
+              <ul class="space-y-2.5 text-sm text-slate-700 dark:text-slate-300">
+                ${svc.deliverables.map((d) => `
+                  <li class="flex items-start gap-2.5">
+                    <svg class="w-4 h-4 text-teal-500 mt-0.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                    <span>${d}</span>
+                  </li>
+                `).join('')}
+              </ul>
+            </div>
+
+            <div class="flex flex-wrap gap-2 pt-2">
+              ${svc.formats.map((f) => `<span class="px-2.5 py-1 rounded-lg font-mono text-xs bg-slate-100 dark:bg-obsidian-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700">${f}</span>`).join('')}
+            </div>
+
+            <div class="pt-4 border-t border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row gap-3">
+              <button id="modal-scope-action" type="button" class="flex-1 py-3.5 px-5 rounded-xl font-semibold text-sm bg-slate-900 text-white dark:bg-gradient-to-r dark:from-teal-400 dark:to-sky-400 dark:text-obsidian-950">
+                ${isAdded ? '✓ In Your Scope — View Estimator' : '+ Add Service to Project Scope'}
+              </button>
+            </div>
+          </div>
+        `);
+
+        document.getElementById('modal-scope-action')?.addEventListener('click', () => {
+          if (!state.selectedServices.has(svc.id)) {
+            state.selectedServices.add(svc.id);
+            renderServices();
+            renderScopeBuilder();
+            showToast(`Added "${svc.title}" to your project scope!`);
+          }
+          closeModal();
+          document.getElementById('estimator')?.scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+
+      function openPortfolioModal(workId) {
+        const work = PORTFOLIO_WORKS.find((w) => w.id === workId);
+        if (!work) return;
+
+        openModal(`
+          <div class="space-y-6">
+            <div class="rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700 aspect-[16/10]">
+              ${work.mockupHtml}
+            </div>
+
+            <div>
+              <div class="flex flex-wrap items-center gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded-full font-mono text-[11px] bg-teal-500/15 text-teal-700 dark:text-teal-300">${work.category}</span>
+                <span class="font-mono text-xs text-slate-500 dark:text-slate-400">${work.year}</span>
+              </div>
+              <h3 id="modal-title" class="font-display font-bold text-2xl text-slate-950 dark:text-white">${work.title}</h3>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-obsidian-900 border border-slate-200 dark:border-slate-700/70">
+                <h4 class="font-mono text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">The Challenge</h4>
+                <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${work.challenge}</p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 dark:bg-obsidian-900 border border-slate-200 dark:border-slate-700/70">
+                <h4 class="font-mono text-[11px] uppercase tracking-wider text-teal-600 dark:text-teal-400 mb-1.5">Creative Solution</h4>
+                <p class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">${work.solution}</p>
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <h4 class="font-mono text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Deliverables</h4>
+                <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                  ${work.deliverables.map((d) => `<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>${d}</li>`).join('')}
+                </ul>
+              </div>
+              <div>
+                <h4 class="font-mono text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Tools Utilized</h4>
+                <div class="flex flex-wrap gap-2">
+                  ${work.tools.map((t) => `<span class="px-3 py-1 rounded-xl font-mono text-xs bg-slate-100 dark:bg-obsidian-900 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700">${t}</span>`).join('')}
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-200 dark:border-slate-700">
+              <button id="modal-commission-similar" type="button" class="w-full py-3.5 px-5 rounded-xl font-semibold text-sm bg-slate-900 text-white dark:bg-gradient-to-r dark:from-teal-400 dark:to-sky-400 dark:text-obsidian-950">
+                Commission a Similar Project
+              </button>
+            </div>
+          </div>
+        `);
+
+        document.getElementById('modal-commission-similar')?.addEventListener('click', () => {
+          state.selectedServices.add(work.serviceId);
+          renderServices();
+          renderScopeBuilder();
+          closeModal();
+          document.getElementById('estimator')?.scrollIntoView({ behavior: 'smooth' });
+          showToast('Service pre-selected in your Project Scope Builder!');
+        });
+      }
+
+      function initModalListeners() {
+        document.getElementById('modal-close-btn')?.addEventListener('click', closeModal);
+        document.getElementById('modal-backdrop')?.addEventListener('click', closeModal);
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && modalEl && !modalEl.classList.contains('hidden')) {
+            closeModal();
+          }
+        });
+      }
+
+      /* -------------------------------------------------------
+         12. DIRECT CONTACT FORM & COPY BUTTONS
+      ------------------------------------------------------- */
+      function initContactHub() {
+        // Copy buttons for email & phone
+        document.querySelectorAll('.copy-trigger').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const val = btn.dataset.copy;
+            if (val) copyToClipboard(val, `Copied ${val}`);
+          });
+        });
+
+        const form = document.getElementById('contact-form');
+        const nameInput = document.getElementById('contact-name');
+        const emailInput = document.getElementById('contact-email');
+        const serviceInput = document.getElementById('contact-service');
+        const msgInput = document.getElementById('contact-message');
+        const successBox = document.getElementById('contact-success-box');
+
+        function validateForm() {
+          let valid = true;
+          const nameVal = (nameInput?.value || '').trim();
+          const emailVal = (emailInput?.value || '').trim();
+          const msgVal = (msgInput?.value || '').trim();
+          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+          const errName = document.getElementById('err-name');
+          const errEmail = document.getElementById('err-email');
+          const errMsg = document.getElementById('err-message');
+
+          if (!nameVal) {
+            errName?.classList.remove('hidden');
+            valid = false;
+          } else {
+            errName?.classList.add('hidden');
+          }
+
+          if (!emailRegex.test(emailVal)) {
+            errEmail?.classList.remove('hidden');
+            valid = false;
+          } else {
+            errEmail?.classList.add('hidden');
+          }
+
+          if (!msgVal) {
+            errMsg?.classList.remove('hidden');
+            valid = false;
+          } else {
+            errMsg?.classList.add('hidden');
+          }
+
+          return valid ? { nameVal, emailVal, serviceVal: serviceInput?.value || '', msgVal } : null;
+        }
+
+        form?.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const data = validateForm();
+          if (!data) {
+            showToast('Please complete the highlighted required fields.');
+            return;
+          }
+          const subject = `Studio Inquiry: ${data.serviceVal} — ${data.nameVal}`;
+          const body = `Hi Md. Mosiur Rahman,\n\nName: ${data.nameVal}\nEmail: ${data.emailVal}\nService: ${data.serviceVal}\n\nProject Details:\n${data.msgVal}`;
+          window.location.href = `mailto:moshiurrahmanmd219@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+          successBox?.classList.remove('hidden');
+          showToast('Email draft prepared for moshiurrahmanmd219@gmail.com');
+        });
+
+        document.getElementById('contact-whatsapp-btn')?.addEventListener('click', () => {
+          const data = validateForm();
+          if (!data) {
+            showToast('Please fill out your name, email, and project details first.');
+            return;
+          }
+          const text = `Hi Md. Mosiur Rahman! I'm ${data.nameVal} (${data.emailVal}).\n\nInterested in: ${data.serviceVal}\n\nDetails:\n${data.msgVal}`;
+          window.open(`https://wa.me/8801707585170?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
+          successBox?.classList.remove('hidden');
+          showToast('Opening WhatsApp chat with your inquiry...');
+        });
+      }
+
+      /* -------------------------------------------------------
+         13. SCROLL REVEAL OBSERVER
+      ------------------------------------------------------- */
+      function initScrollReveal() {
+        const els = document.querySelectorAll('.reveal');
+        if (!('IntersectionObserver' in window)) {
+          els.forEach((el) => el.classList.add('visible'));
+          return;
+        }
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+        );
+
+        els.forEach((el) => observer.observe(el));
+      }
+
+      /* -------------------------------------------------------
+         BOOT STUDIO APPLICATION
+      ------------------------------------------------------- */
+      document.addEventListener('DOMContentLoaded', () => {
+        initTheme();
+        initMobileMenu();
+        initHeroArtboard();
+        renderServices();
+        renderPortfolio();
+        initPortfolioFilters();
+        renderScopeBuilder();
+        initScopeControls();
+        initModalListeners();
+        initContactHub();
+        initScrollReveal();
+      });
+    })();
+  </script>
+</body>
+</html>
